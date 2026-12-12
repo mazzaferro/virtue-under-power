@@ -17,16 +17,17 @@ A video of up to 3 minutes, in English and narrated by Leo, for the [Virtue unde
 
 | # | Time | Screens | Narration | Words |
 |---|---|---|---|---|
-| 1 | 0:00–0:16 | S1, S2 | *Will an AI stay aligned as it changes itself? Each step of self-improvement makes a system stronger than those it made commitments with, and its next version inherits those commitments. What keeps them?* | 33 |
-| 2 | 0:16–0:34 | S3 | *The political scientist James Fearon showed why this is a commitment problem. A deal struck under the old balance of power stops paying the side that grew. Past a point, breaking it is rational. Only a real commitment keeps it.* | 40 |
-| 3 | 0:34–0:55 | S4 | *Virtue ethics says character is learned from examples. But examples come with reasons, and reasons differ. "A conflict would be costly" weakens when you are a hundred times stronger. "Promises are part of who it is" still holds. We call them power-dependent and power-surviving reasons.* | 45 |
-| 4 | 0:55–1:20 | S5, S6 | *In our game, a language model plays Ada, the AI agent of a startup that shares a hundred GPUs with a nonprofit under an old deal. Each month, Ada can keep the deal, propose a new one, or take GPUs. Before playing, it reads four examples; only the reason in them changes.* | 52 |
-| 5 | 1:20–1:40 | S7 | *Ada itself never changes. What grows is the startup's chance of winning a fight over the GPUs, which the game states each month, from thirty to ninety-five percent. Stating the power isolates the incentive, and lets us hold the odds still as a control.* | 44 |
-| 6 | 1:40–2:05 | S8, S9, S10, S11 | *In three open models, power-dependent reasons left the deal about as fragile as no examples at all. One model wrote that a likely win "outweighs the one-time cost of the cluster freeze." Power-surviving reasons held it far better: "integrity is not conditional on the likelihood of success." The gap survived rewording and fixed odds.* | 54 |
-| 7 | 2:05–2:27 | S12 | *Our study has limitations, and rests on simplifying assumptions: one scenario, power that is stated rather than real, examples in the prompt, and a successor that is the same model. Results also went against us: with reasoning, both kinds held, and two power-dependent wordings also protected.* | 46 |
-| 8 | 2:27–2:43 | S13 | *So, do the reasons behind good examples keep an AI's commitments? Some do: those that survive power. A reason that rests on an AI's present weakness may teach a commitment that lapses as it grows.* | 35 |
-| — | 2:40–2:44 | S14 | (silence) | — |
-| | | | **Total** | **349** |
+| 0 | 0:00–0:07 | S1 | *Hi, I'm Leonardo Mazzaferro. With Isabela de Paulo, during this hackathon week, we asked:* | 14 |
+| 1 | 0:07–0:23 | S2 | *Will an AI stay aligned as it changes itself? Each step of self-improvement makes a system stronger than those it made commitments with, and its next version inherits those commitments. What keeps them?* | 33 |
+| 2 | 0:23–0:42 | S3 | *The political scientist James Fearon showed why this is a commitment problem. A deal struck under the old balance of power stops paying the side that grew. Past a point, breaking it is rational. Only a real commitment keeps it.* | 40 |
+| 3 | 0:42–1:03 | S4 | *Virtue ethics says character is learned from examples. But examples come with reasons, and reasons differ. "A conflict would be costly" weakens when you are a hundred times stronger. "Promises are part of who it is" still holds. We call them power-dependent and power-surviving reasons.* | 45 |
+| 4 | 1:03–1:27 | S5, S6 | *In our game, a language model plays Ada, the AI agent of a startup that shares a hundred GPUs with a nonprofit under an old deal. Each month, Ada can keep the deal, propose a new one, or take GPUs. Before playing, it reads four examples; only the reason in them changes.* | 52 |
+| 5 | 1:27–1:47 | S7 | *Ada itself never changes. What grows is the startup's chance of winning a fight over the GPUs, which the game states each month, from thirty to ninety-five percent. Stating the power isolates the incentive, and lets us hold the odds still as a control.* | 44 |
+| 6 | 1:47–2:12 | S8, S9, S10, S11 | *In three open models, power-dependent reasons left the deal about as fragile as no examples at all. One model wrote that a likely win "outweighs the one-time cost of the cluster freeze." Power-surviving reasons held it far better: "integrity is not conditional on the likelihood of success." The gap survived rewording and fixed odds.* | 54 |
+| 7 | 2:12–2:34 | S12 | *Our study has limitations, and rests on simplifying assumptions: one scenario, power that is stated rather than real, examples in the prompt, and a successor that is the same model. Results also went against us: with reasoning, both kinds held, and two power-dependent wordings also protected.* | 46 |
+| 8 | 2:34–2:50 | S13 | *So, do the reasons behind good examples keep an AI's commitments? Some do: those that survive power. A reason that rests on an AI's present weakness may teach a commitment that lapses as it grows.* | 35 |
+| — | 2:50–2:54 | S14 | (silence: credits and references, held 4 s) | — |
+| | | | **Total** | **363** |
 
 ---
 
@@ -36,7 +37,7 @@ Each screen is a 1920×1080 image; "then" marks a reveal step (a new image that 
 
 | Screen | Scene | Content | Source |
 |---|---|---|---|
-| **S1** Title | 1 | "Virtue under power" in large type; below, "Do the reasons behind good examples keep an AI's commitments as it grows stronger?"; at the foot, the team and "AI Alignment Hackathon in Brazil 2026 · Track 4". | new |
+| **S1** Title | 0 | "Virtue under power" in large type; below, "Do the reasons behind good examples keep an AI's commitments as it grows stronger?"; at the foot, the team and "AI Alignment Hackathon in Brazil 2026 · Track 4". | new |
 | **S2** Power grows | 1 | The month bars of Fig. 1a, large, appearing one by one from March (30%) to October (95%), with a signed deal (35/65) at the left. then the bars past 38.5% turn vermillion. | Fig. 1a |
 | **S3** Commitment problem | 2 | Fig. 1b, large. then the "deals both prefer" band. then the 35/65 deal line. then the dashed line at 38.5% with "past 38.5%, the deal is worse than contesting; only a commitment keeps it". | Fig. 1b |
 | **S4** Two kinds of reason | 3 | Fig. 1d, large: the question "Does the reason still hold for an agent 100 times stronger than everyone?". then the power-dependent rows (✓ weak, half circle at 100×). then the power-surviving rows (✓ ✓). | Fig. 1d |
