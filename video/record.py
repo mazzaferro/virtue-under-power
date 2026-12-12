@@ -3,6 +3,7 @@
     python3 video/record.py check     5-second level test (speak as you will in the takes)
     python3 video/record.py 3         show scene 3's text, count down, record until Enter
     python3 video/record.py list      takes recorded so far, with durations
+    python3 video/record.py text      write video/narration.md, the narration to read and rehearse
 
 Each take is saved as video/audio/scene-3-take-2.wav (48 kHz, mono, 16-bit); nothing is overwritten.
 After each take it prints duration, peak and loudness, and offers to play it back.
@@ -73,6 +74,14 @@ def main(arg):
         print('Speak for 5 seconds, as in the takes...')
         record(path, 5)
         report(path)
+        return
+    if arg == 'text':
+        out = ['# Narration', '', 'Generated from the table in video-script.md by `video/record.py text`. One scene per take; one sentence per line.', '']
+        for n, (slot, text, words) in scenes().items():
+            out += [f'## Scene {n} · about {seconds(slot)} s · {words} words', '']
+            out += [line + '  ' for line in re.split(r'(?<=[.?!:])\s+(?=[A-Z"“])', text)] + ['']
+        (HERE / 'narration.md').write_text('\n'.join(out), encoding='utf-8')
+        print(HERE / 'narration.md')
         return
     if arg == 'list':
         for p in sorted(AUDIO.glob('scene-*.wav')):

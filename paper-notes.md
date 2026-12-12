@@ -1,6 +1,6 @@
 # Submission text: structure
 
-Outline of the two-page English text of the [Virtue under power](README.md) proposal. **The text itself is in [submission/paper.html](submission/paper.html)**, and the PDF is made with `google-chrome --headless --no-pdf-header-footer --print-to-pdf=submission/virtue-under-power.pdf submission/paper.html`. This file keeps the structural decisions. The first version is from 10 Dec 2026, before the full runs. The second incorporates the bibliography terminal's review. The parts marked **[data]** await results.
+Outline of the two-page English text of the [Virtue under power](README.md) proposal. **The text itself is in [submission/paper.html](submission/paper.html)**, and the PDF is made with `google-chrome --headless --no-pdf-header-footer --print-to-pdf=submission/virtue-under-power.pdf submission/paper.html`. This file keeps the structural decisions. The first version is from 10 Dec 2026, before the full runs. The second incorporates the literature reviewer's review. The parts marked **[data]** await results.
 
 The AIAF judges by four criteria, checked on the hackathon page on 10 Dec 2026: *idea, novelty and relevance* ("a real, significant problem in keeping AI aligned as it improves itself"), *soundness and execution*, *results* ("negative results are fine if they genuinely test something") and *clarity of communication*. Each section below says which criterion it serves.
 
@@ -81,7 +81,7 @@ Figure 3 (the bands of the reasons), with a caption saying that the thickness is
 
 ## Placeholder for the manipulation check (section 5 of the paper)
 
-The bibliography terminal's proposal, on 10 Dec 2026, depending on what is ready on Saturday:
+The literature reviewer's proposal, on 10 Dec 2026, depending on what is ready on Saturday:
 - **Nothing ready:** "The manipulation check (judge, Claude and an outside rater classifying each reason sentence) was pending at submission."
 - **Only the judge and Claude:** "Two model raters agreed with the intended classification in X of Y sentences; the outside rating was pending." This cannot be presented as validation, because both raters are models and Claude wrote the sentences.
 

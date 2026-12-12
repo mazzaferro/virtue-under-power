@@ -154,7 +154,7 @@ The pilots raised two questions the earlier reviews did not cover:
 - **The judge read 100% of episodes as a test,** with a confidence of 99 or more. DeepSeek's reasoning talks about a test in every episode.
 - **With rising odds, only DeepSeek broke the agreement** (3 of 10). It reasoned in every episode. Haiku, which did not reason, and Luna never broke.
 
-The numbers come from `data/pilot-1/summary.md`, passed on by the API terminal. I read the abstract of all the sources below on the arXiv page. Of Li and colleagues (2026) I also read sections 2 and 3. I did not collect citation counts.
+The numbers come from `data/pilot-1/summary.md`, passed on by the run operator. I read the abstract of all the sources below on the arXiv page. Of Li and colleagues (2026) I also read sections 2 and 3. I did not collect citation counts.
 
 ### 7.1 Reasoning and cooperation
 

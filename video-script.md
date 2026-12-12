@@ -7,7 +7,7 @@ A video of up to 3 minutes, in English and narrated by Leo, for the [Virtue unde
 **Production.** Screens are 1920×1080, in the paper's style (white background, Linux Biolinum, Okabe-Ito vermillion for power-dependent reasons and blue for power-surviving ones), built from the paper's figures and revealed step by step. Leo records one take per scene, so a mistake costs one scene. Captions are burned into the image (judges often watch muted) and also delivered as an `.srt` file. No music. Voice only, no camera.
 
 **Rules for the narration.**
-- Every claim must match the paper; the bb terminal checks the script before recording.
+- Every claim must match the paper; the literature reviewer checks the script before recording.
 - Ada is "it", as in the paper.
 - The two quotes are verbatim from recorded episodes (Qwen 3.5 397B, first run, `followup-397b`), and the screen says which condition and month they come from.
 
@@ -73,7 +73,7 @@ Scene 5 carries it. The paper says it in Section 3 ("Ada itself does not change;
 
 ## Steps
 
-1. Script and screens: review by Leo, fact check by the bb terminal.
+1. Script and screens: review by Leo, fact check by the literature reviewer.
 2. Screens built by a script, as images, from the paper's figures.
 3. Leo records one take per scene (phone or microphone, quiet room, WAV or the phone's best format), reading the narration column.
 4. Audio cleaned (level, noise, silences); captions timed from each take's length.
