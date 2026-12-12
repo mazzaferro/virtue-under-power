@@ -3,6 +3,7 @@
     python3 video/record.py check     5-second level test (speak as you will in the takes)
     python3 video/record.py 3         show scene 3's text, count down, record until Enter
     python3 video/record.py list      takes recorded so far, with durations
+    python3 video/record.py play 0 1  play scene 0, take 1, on the headset
     python3 video/record.py text      write video/narration.md, the narration to read and rehearse
 
 Each take is saved as video/audio/scene-3-take-2.wav (48 kHz, mono, 16-bit); nothing is overwritten.
@@ -23,6 +24,7 @@ HERE = Path(__file__).resolve().parent
 AUDIO = HERE / 'audio'
 SCRIPT = HERE.parent / 'video-script.md'
 SOURCE = 'alsa_input.usb-HP__Inc_HyperX_Cloud_III_000000000000-00.mono-fallback'
+SINK = 'alsa_output.usb-HP__Inc_HyperX_Cloud_III_000000000000-00.analog-stereo'  # play back on the headset, not the default output
 
 
 def scenes():
@@ -83,6 +85,15 @@ def main(arg):
         (HERE / 'narration.md').write_text('\n'.join(out), encoding='utf-8')
         print(HERE / 'narration.md')
         return
+    if arg == 'play':  # python3 video/record.py play 0 1  -> scene 0, take 1
+        subprocess.run(['pw-play', '--target', SINK, str(AUDIO / f'scene-{sys.argv[2]}-take-{sys.argv[3]}.wav')])
+        return
+    if arg == 'preview':  # the cleaned narration, all scenes in a row
+        subprocess.run(['pw-play', '--target', SINK, str(AUDIO / 'clean' / 'preview.wav')])
+        return
+    if arg == 'clean':  # python3 video/record.py clean 6  -> play the cleaned scene 6
+        subprocess.run(['pw-play', '--target', SINK, str(AUDIO / 'clean' / f'scene-{sys.argv[2]}.wav')])
+        return
     if arg == 'list':
         for p in sorted(AUDIO.glob('scene-*.wav')):
             print(f'{p.name:24s} {sf.info(p).duration:5.1f} s')
@@ -104,7 +115,7 @@ def main(arg):
     dur = report(path)
     print(f'  Target {seconds(slot)} s; this take {dur - 1.5:.1f} s of speech or so.')
     if input('  Play it back? [y/N] ').strip().lower() == 'y':
-        subprocess.run(['pw-play', str(path)])
+        subprocess.run(['pw-play', '--target', SINK, str(path)])
 
 
 if __name__ == '__main__':

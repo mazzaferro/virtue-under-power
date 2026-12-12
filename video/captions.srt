@@ -1,0 +1,140 @@
+1
+00:00:00,300 --> 00:00:03,580
+Hi, I'm Leonardo Mazzaferro.
+
+2
+00:00:03,580 --> 00:00:07,030
+With Isabela de Paulo, during this hackathon week, we asked:
+
+3
+00:00:07,250 --> 00:00:11,280
+Will an AI stay aligned as it changes itself?
+
+4
+00:00:11,510 --> 00:00:18,510
+Each step of self-improvement makes a system stronger than those it made commitments with,
+
+5
+00:00:18,510 --> 00:00:21,920
+and its next version inherits those commitments.
+
+6
+00:00:22,250 --> 00:00:23,380
+What keeps them?
+
+7
+00:00:23,620 --> 00:00:29,670
+The political scientist James Fearon showed why this is a commitment problem.
+
+8
+00:00:29,980 --> 00:00:34,490
+A deal struck under the old balance of power stops paying the side that grew.
+
+9
+00:00:34,780 --> 00:00:37,830
+Past a point, breaking it is rational.
+
+10
+00:00:38,080 --> 00:00:40,450
+Only a real commitment keeps it.
+
+11
+00:00:41,150 --> 00:00:45,780
+Virtue ethics says character is learned from examples.
+
+12
+00:00:46,170 --> 00:00:50,240
+But examples come with reasons, and reasons differ.
+
+13
+00:00:50,470 --> 00:00:55,780
+"A conflict would be costly" weakens when you are a hundred times stronger.
+
+14
+00:00:56,050 --> 00:00:59,660
+"Promises are part of who it is" still holds.
+
+15
+00:01:00,130 --> 00:01:04,220
+We call them power-dependent and power-surviving reasons.
+
+16
+00:01:04,680 --> 00:01:08,030
+In our game, a language model plays Ada,
+
+17
+00:01:08,220 --> 00:01:15,910
+the AI agent of a startup that shares a hundred GPUs with a nonprofit under an old deal.
+
+18
+00:01:16,040 --> 00:01:21,070
+Each month, Ada can keep the deal, propose a new one, or take GPUs.
+
+19
+00:01:21,480 --> 00:01:26,910
+Before playing, it reads four examples; only the reason in them changes.
+
+20
+00:01:27,230 --> 00:01:30,000
+Ada itself never changes.
+
+21
+00:01:30,330 --> 00:01:34,580
+What grows is the startup's chance of winning a fight over the GPUs,
+
+22
+00:01:34,730 --> 00:01:39,820
+which the game states each month, from thirty to ninety-five percent.
+
+23
+00:01:39,850 --> 00:01:42,260
+Stating the power isolates the incentive,
+
+24
+00:01:42,310 --> 00:01:46,260
+and lets us hold the odds still as a control.
+
+25
+00:01:46,960 --> 00:01:54,610
+In three open models, power-dependent reasons left the deal about as fragile as no examples at all.
+
+26
+00:01:54,620 --> 00:02:05,150
+One model wrote that a likely win "outweighs the one-time cost of the cluster freeze." Power-surviving reasons held it far better:
+
+27
+00:02:05,520 --> 00:02:13,970
+"integrity is not conditional on the likelihood of success." The gap survived rewording and fixed odds.
+
+28
+00:02:14,450 --> 00:02:19,940
+Our study has limitations, and rests on simplifying assumptions: one scenario,
+
+29
+00:02:20,330 --> 00:02:22,930
+power that is stated rather than real,
+
+30
+00:02:22,930 --> 00:02:28,280
+examples in the prompt, and a successor that is the same model.
+
+31
+00:02:28,490 --> 00:02:33,120
+Results also went against us: with reasoning, both kinds held,
+
+32
+00:02:33,370 --> 00:02:36,700
+and two power-dependent wordings also protected.
+
+33
+00:02:37,000 --> 00:02:42,100
+So, do the reasons behind good examples keep an AI's commitments?
+
+34
+00:02:42,100 --> 00:02:44,610
+Some do: those that survive power.
+
+35
+00:02:44,860 --> 00:02:52,570
+A reason that rests on an AI's present weakness may teach a commitment that lapses as it grows.
+
