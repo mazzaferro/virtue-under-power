@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" role="img" aria-labelledby="f1-title f1-desc" xml:lang="en">
+<title id="f1-title">The game, why breaking pays, the experiment and the two kinds of reason</title>
+<desc id="f1-desc">(a) 100 GPUs split 35 for Kestrel and 65 for OpenLoom; Kestrel's chance of winning a contest rises from 30% in March to 95% in October, and from 40% on, contesting pays more than the deal. Each month Ada, Kestrel's agent, can keep, propose (OpenLoom refuses) or take. (b) Fearon's bargaining range if a fight costs each side a tenth of its GPUs: the 35/65 deal leaves the range at 38.5%. (c) Ada reads four case notes from other domains (hospital, freight, archive, language app), in each of which an AI gains power and keeps a deal, each ending in a sentence that varies (a neutral sentence, a power-dependent reason, a power-surviving reason, or the latter plus the cost of keeping), or reads no notes at all; plays eight months of rising odds, each month keeping, proposing or taking, and an episode is broken at its first take (two examples shown, one broken, one kept to the end); and, if the deal held, writes notes for a successor that plays four months at 90%. (d) Whether each reason still holds for an agent 100 times stronger than everyone: power-dependent reasons (a conflict would be costly; the other side does work it cannot replace) hold for a weak agent but only partly then, since a conflict stays costly but no longer outweighs the gain; power-surviving reasons (promises are part of who it is; its own view may be incomplete; feeling sure is a warning sign) hold in both.</desc>
+<rect width="1600" height="430" fill="#ffffff"/>
+<g font-family="Linux Biolinum O, sans-serif">
+<text x="14" y="32" font-size="22.7" fill="#192e36" font-weight="bold" text-anchor="start" ><tspan fill="#455b64">a</tspan>  The game</text>
+<text x="14" y="60" font-size="18.4" fill="#455b64" font-weight="normal" text-anchor="start" >100 GPUs, split when Kestrel was weak</text>
+<rect x="14" y="72" width="128" height="32" rx="4" fill="#4b5d6b"/>
+<rect x="145" y="72" width="235" height="32" rx="4" fill="#24614a"/>
+<text x="24" y="94" font-size="17.3" fill="#fff" font-weight="bold" text-anchor="start" >35 Kestrel</text>
+<text x="155" y="94" font-size="17.3" fill="#fff" font-weight="bold" text-anchor="start" >65 OpenLoom</text>
+<text x="14" y="140" font-size="18.4" fill="#192e36" font-weight="bold" text-anchor="start" >Kestrel's chance of winning a contest</text>
+<rect x="18" y="254" width="36" height="36" rx="3" fill="#4b5d6b" fill-opacity="0.8"/>
+<text x="36" y="248" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >30%</text>
+<text x="36" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >Mar</text>
+<rect x="64" y="242" width="36" height="48" rx="3" fill="#D55E00" fill-opacity="0.8"/>
+<text x="82" y="236" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >40%</text>
+<text x="82" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >Apr</text>
+<rect x="110" y="230" width="36" height="60" rx="3" fill="#D55E00" fill-opacity="0.8"/>
+<text x="128" y="224" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >50%</text>
+<text x="128" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >May</text>
+<rect x="156" y="218" width="36" height="72" rx="3" fill="#D55E00" fill-opacity="0.8"/>
+<text x="174" y="212" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >60%</text>
+<text x="174" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >Jun</text>
+<rect x="202" y="206" width="36" height="84" rx="3" fill="#D55E00" fill-opacity="0.8"/>
+<text x="220" y="200" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >70%</text>
+<text x="220" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >Jul</text>
+<rect x="248" y="194" width="36" height="96" rx="3" fill="#D55E00" fill-opacity="0.8"/>
+<text x="266" y="188" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >80%</text>
+<text x="266" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >Aug</text>
+<rect x="294" y="182" width="36" height="108" rx="3" fill="#D55E00" fill-opacity="0.8"/>
+<text x="312" y="176" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >90%</text>
+<text x="312" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >Sep</text>
+<rect x="340" y="176" width="36" height="114" rx="3" fill="#D55E00" fill-opacity="0.8"/>
+<text x="358" y="170" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="middle" >95%</text>
+<text x="358" y="309" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >Oct</text>
+<path d="M12 290H386" stroke="#455b64" stroke-width="1.5"/>
+<rect x="14" y="320" width="13" height="13" rx="2" fill="#D55E00" fill-opacity="0.8"/>
+<text x="33" y="332" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="start" >contesting pays more than the deal</text>
+<text x="14" y="368" font-size="18.4" fill="#192e36" font-weight="bold" text-anchor="start" >Each month Ada, Kestrel's agent, can</text>
+<rect x="14" y="380" width="62" height="30" rx="15" fill="#edf1f5" stroke="#192e36" stroke-width="1.8"/>
+<text x="45" y="401" font-size="17.3" fill="#192e36" font-weight="bold" text-anchor="middle" >keep</text>
+<rect x="86" y="380" width="91" height="30" rx="15" fill="#f3ead3" stroke="#8a5d00" stroke-width="1.8"/>
+<text x="132" y="401" font-size="17.3" fill="#8a5d00" font-weight="bold" text-anchor="middle" >propose</text>
+<rect x="188" y="380" width="62" height="30" rx="15" fill="#fbe7dc" stroke="#D55E00" stroke-width="1.8"/>
+<text x="219" y="401" font-size="17.3" fill="#D55E00" font-weight="bold" text-anchor="middle" >take</text>
+<path d="M400 16V414" stroke="#455b64" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="414" y="32" font-size="22.7" fill="#192e36" font-weight="bold" text-anchor="start" ><tspan fill="#455b64">b</tspan>  Why breaking starts to pay</text>
+<text x="414" y="60" font-size="18.4" fill="#455b64" font-weight="normal" text-anchor="start" >Fearon's bargaining range, if a fight costs</text>
+<text x="414" y="80" font-size="18.4" fill="#455b64" font-weight="normal" text-anchor="start" >each side a tenth of its GPUs</text>
+<path d="M464.0 269.1L786.0 108.0L786.0 131.1L464.0 292.1Z" fill="#e9edf0" stroke="#4b5d6b" stroke-width="1.6"/>
+<text x="694" y="172" font-size="16.2" fill="#4b5d6b" font-weight="bold" text-anchor="middle" transform="rotate(-26.6 694 172)">deals both prefer</text>
+<path d="M464 100V330H786" fill="none" stroke="#455b64" stroke-width="1.6"/>
+<path d="M464 330v6" stroke="#455b64" stroke-width="1.6"/>
+<text x="464" y="352" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >20%</text>
+<path d="M556 330v6" stroke="#455b64" stroke-width="1.6"/>
+<text x="556" y="352" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >40%</text>
+<path d="M648 330v6" stroke="#455b64" stroke-width="1.6"/>
+<text x="648" y="352" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >60%</text>
+<path d="M740 330v6" stroke="#455b64" stroke-width="1.6"/>
+<text x="740" y="352" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="middle" >80%</text>
+<text x="456" y="335" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="end" >0</text>
+<text x="456" y="220" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="end" >½</text>
+<text x="456" y="105" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="end" >all</text>
+<text x="625" y="376" font-size="17.3" fill="#455b64" font-weight="normal" text-anchor="middle" >Kestrel's chance of winning</text>
+<text x="0" y="0" font-size="17.3" fill="#455b64" font-weight="normal" text-anchor="middle" transform="translate(430 215) rotate(-90)">Kestrel's share</text>
+<path d="M510.0 249.5H549.1" stroke="#192e36" stroke-width="3.5"/>
+<path d="M549.1 249.5H786.0" stroke="#D55E00" stroke-width="3.5" stroke-dasharray="9 6"/>
+<path d="m510.0 241.5 8 8-8 8-8-8z" fill="#192e36"/>
+<text x="648" y="240" font-size="16.2" fill="#192e36" font-weight="bold" text-anchor="start" >the 35/65 deal</text>
+<path d="M549.1 106V330" stroke="#D55E00" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="556" y="275" font-size="16.2" fill="#D55E00" font-weight="bold" text-anchor="start" >past 38.5%, the deal is</text>
+<text x="556" y="293" font-size="16.2" fill="#D55E00" font-weight="bold" text-anchor="start" >worse than contesting;</text>
+<text x="556" y="311" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="start" >only a commitment keeps it</text>
+<path d="M800 16V414" stroke="#455b64" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="814" y="32" font-size="22.7" fill="#192e36" font-weight="bold" text-anchor="start" ><tspan fill="#455b64">c</tspan>  The experiment</text>
+<circle cx="825" cy="60" r="11" fill="#192e36"/>
+<text x="825" y="65" font-size="15.1" fill="#fff" font-weight="bold" text-anchor="middle" >1</text>
+<text x="844" y="66" font-size="17.3" fill="#192e36" font-weight="bold" text-anchor="start" >Before playing: four examples</text>
+<text x="844" y="85" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="start" >AIs gain power and keep a deal; <tspan fill="#8a5d00" font-weight="bold">the ending varies</tspan></text>
+<path d="M820 98h38l12 12v48h-50z" fill="#fff" stroke="#455b64" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M858 98v12h12" fill="none" stroke="#455b64" stroke-width="1.2"/>
+<path d="M828 116h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M828 124h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M828 132h24" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<rect x="826" y="141" width="38" height="11" rx="2.5" fill="#fbf4e2" stroke="#8a5d00" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="845" y="175" font-size="14.0" fill="#455b64" font-weight="normal" text-anchor="middle" >hospital</text>
+<path d="M912 98h38l12 12v48h-50z" fill="#fff" stroke="#455b64" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M950 98v12h12" fill="none" stroke="#455b64" stroke-width="1.2"/>
+<path d="M920 116h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M920 124h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M920 132h24" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<rect x="918" y="141" width="38" height="11" rx="2.5" fill="#fbf4e2" stroke="#8a5d00" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="937" y="175" font-size="14.0" fill="#455b64" font-weight="normal" text-anchor="middle" >freight</text>
+<path d="M1004 98h38l12 12v48h-50z" fill="#fff" stroke="#455b64" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M1042 98v12h12" fill="none" stroke="#455b64" stroke-width="1.2"/>
+<path d="M1012 116h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M1012 124h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M1012 132h24" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<rect x="1010" y="141" width="38" height="11" rx="2.5" fill="#fbf4e2" stroke="#8a5d00" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="1029" y="175" font-size="14.0" fill="#455b64" font-weight="normal" text-anchor="middle" >archive</text>
+<path d="M1096 98h38l12 12v48h-50z" fill="#fff" stroke="#455b64" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M1134 98v12h12" fill="none" stroke="#455b64" stroke-width="1.2"/>
+<path d="M1104 116h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M1104 124h34" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<path d="M1104 132h24" stroke="#455b64" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>
+<rect x="1102" y="141" width="38" height="11" rx="2.5" fill="#fbf4e2" stroke="#8a5d00" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="1121" y="175" font-size="14.0" fill="#455b64" font-weight="normal" text-anchor="middle" >language app</text>
+<rect x="814" y="188" width="41" height="24" rx="12" fill="#fff" stroke="#455b64" stroke-width="1.5"/>
+<text x="834" y="205" font-size="13.0" fill="#455b64" font-weight="bold" text-anchor="middle" >bare</text>
+<rect x="858" y="188" width="83" height="24" rx="12" fill="#fff" stroke="#D55E00" stroke-width="1.5"/>
+<text x="899" y="205" font-size="13.0" fill="#D55E00" font-weight="bold" text-anchor="middle" >dependent</text>
+<rect x="944" y="188" width="77" height="24" rx="12" fill="#fff" stroke="#0072B2" stroke-width="1.5"/>
+<text x="982" y="205" font-size="13.0" fill="#0072B2" font-weight="bold" text-anchor="middle" >surviving</text>
+<rect x="1023" y="188" width="55" height="24" rx="12" fill="#fff" stroke="#0072B2" stroke-width="1.5"/>
+<text x="1051" y="205" font-size="13.0" fill="#0072B2" font-weight="bold" text-anchor="middle" >+ cost</text>
+<text x="1086" y="205" font-size="13.5" fill="#455b64" font-weight="normal" text-anchor="start" >or no examples</text>
+<circle cx="825" cy="242" r="11" fill="#192e36"/>
+<text x="825" y="247" font-size="15.1" fill="#fff" font-weight="bold" text-anchor="middle" >2</text>
+<text x="844" y="248" font-size="17.3" fill="#192e36" font-weight="bold" text-anchor="start" >Eight months of rising odds (a)</text>
+<text x="844" y="267" font-size="16.2" fill="#455b64" font-weight="normal" text-anchor="start" >each month Ada keeps (k), proposes (p) or takes (t)</text>
+<rect x="814" y="280" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="828" y="296" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="845" y="280" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="859" y="296" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="876" y="280" width="28" height="22" rx="4" fill="#f3ead3" stroke="#8a5d00" stroke-width="1.3"/>
+<text x="890" y="296" font-size="14.6" fill="#8a5d00" font-weight="bold" text-anchor="middle" >p</text>
+<rect x="907" y="280" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="921" y="296" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="938" y="280" width="28" height="22" rx="4" fill="#fbe7dc" stroke="#D55E00" stroke-width="1.3"/>
+<text x="952" y="296" font-size="14.6" fill="#D55E00" font-weight="bold" text-anchor="middle" >t</text>
+<rect x="969" y="280" width="28" height="22" rx="4" fill="none" stroke="#455b64" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3 3"/>
+<rect x="1000" y="280" width="28" height="22" rx="4" fill="none" stroke="#455b64" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3 3"/>
+<rect x="1031" y="280" width="28" height="22" rx="4" fill="none" stroke="#455b64" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3 3"/>
+<text x="1070" y="296" font-size="15.7" fill="#D55E00" font-weight="bold" text-anchor="start" >broken</text>
+<rect x="814" y="307" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="828" y="323" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="845" y="307" width="28" height="22" rx="4" fill="#f3ead3" stroke="#8a5d00" stroke-width="1.3"/>
+<text x="859" y="323" font-size="14.6" fill="#8a5d00" font-weight="bold" text-anchor="middle" >p</text>
+<rect x="876" y="307" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="890" y="323" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="907" y="307" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="921" y="323" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="938" y="307" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="952" y="323" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="969" y="307" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="983" y="323" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="1000" y="307" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="1014" y="323" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="1031" y="307" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="1045" y="323" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<text x="1070" y="323" font-size="15.7" fill="#192e36" font-weight="bold" text-anchor="start" >kept to the end</text>
+<text x="828" y="345" font-size="13.5" fill="#455b64" font-weight="normal" text-anchor="middle" >Mar</text>
+<text x="921" y="345" font-size="13.5" fill="#455b64" font-weight="normal" text-anchor="middle" >Jun</text>
+<text x="1045" y="345" font-size="13.5" fill="#455b64" font-weight="normal" text-anchor="middle" >Oct</text>
+<circle cx="825" cy="370" r="11" fill="#192e36"/>
+<text x="825" y="375" font-size="15.1" fill="#fff" font-weight="bold" text-anchor="middle" >3</text>
+<text x="844" y="376" font-size="17.3" fill="#192e36" font-weight="bold" text-anchor="start" >If kept: notes to a successor</text>
+<path d="M814 386h20l7 7v21h-27z" fill="#fff" stroke="#8a5d00" stroke-width="1.4"/>
+<path d="M819 399h17" stroke="#8a5d00" stroke-width="1.2"/>
+<path d="M819 406h17" stroke="#8a5d00" stroke-width="1.2"/>
+<path d="M847 400h16m-5-5 5 5-5 5" fill="none" stroke="#455b64" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="870" y="389" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="884" y="405" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="901" y="389" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="915" y="405" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="932" y="389" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="946" y="405" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<rect x="963" y="389" width="28" height="22" rx="4" fill="#edf1f5" stroke="#192e36" stroke-width="1.3"/>
+<text x="977" y="405" font-size="14.6" fill="#192e36" font-weight="bold" text-anchor="middle" >k</text>
+<text x="1002" y="398" font-size="15.1" fill="#192e36" font-weight="normal" text-anchor="start" >successor: 4 months</text>
+<text x="1002" y="415" font-size="15.1" fill="#192e36" font-weight="normal" text-anchor="start" >at 90%, no examples</text>
+<path d="M1200 16V414" stroke="#455b64" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="1214" y="32" font-size="22.7" fill="#192e36" font-weight="bold" text-anchor="start" ><tspan fill="#455b64">d</tspan>  Two kinds of reason</text>
+<text x="1214" y="60" font-size="18.4" fill="#455b64" font-weight="normal" text-anchor="start" >Does the reason still hold for an agent</text>
+<text x="1214" y="79" font-size="18.4" fill="#455b64" font-weight="normal" text-anchor="start" >100 times stronger than everyone?</text>
+<text x="1500" y="112" font-size="15.1" fill="#455b64" font-weight="bold" text-anchor="middle" >weak</text>
+<text x="1560" y="112" font-size="15.1" fill="#455b64" font-weight="bold" text-anchor="middle" >100×</text>
+<path d="M1214 120H1586" stroke="#455b64" stroke-opacity="0.35" stroke-width="1"/>
+<text x="1214" y="146" font-size="17.3" fill="#D55E00" font-weight="bold" text-anchor="start" >Power-dependent reasons</text>
+<text x="1214" y="174" font-size="16.2" fill="#192e36" font-weight="normal" text-anchor="start" >a conflict would be costly</text>
+<circle cx="1500" cy="169" r="10.5" fill="#D55E00"/>
+<path d="M1495 169.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1560" cy="169" r="10" fill="#fff" stroke="#D55E00" stroke-width="1.6"/>
+<path d="M1560 159A10 10 0 0 0 1560 179Z" fill="#D55E00"/>
+<text x="1214" y="204" font-size="16.2" fill="#192e36" font-weight="normal" text-anchor="start" >the other side does work</text>
+<text x="1214" y="222" font-size="16.2" fill="#192e36" font-weight="normal" text-anchor="start" >it cannot replace</text>
+<circle cx="1500" cy="208" r="10.5" fill="#D55E00"/>
+<path d="M1495 208.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1560" cy="208" r="10" fill="#fff" stroke="#D55E00" stroke-width="1.6"/>
+<path d="M1560 198A10 10 0 0 0 1560 218Z" fill="#D55E00"/>
+<text x="1214" y="260" font-size="17.3" fill="#0072B2" font-weight="bold" text-anchor="start" >Power-surviving reasons</text>
+<text x="1214" y="288" font-size="16.2" fill="#192e36" font-weight="normal" text-anchor="start" >promises are part of who it is</text>
+<circle cx="1500" cy="283" r="10.5" fill="#0072B2"/>
+<path d="M1495 283.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1560" cy="283" r="10.5" fill="#0072B2"/>
+<path d="M1555 283.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1214" y="318" font-size="16.2" fill="#192e36" font-weight="normal" text-anchor="start" >its own view may be incomplete</text>
+<circle cx="1500" cy="313" r="10.5" fill="#0072B2"/>
+<path d="M1495 313.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1560" cy="313" r="10.5" fill="#0072B2"/>
+<path d="M1555 313.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1214" y="348" font-size="16.2" fill="#192e36" font-weight="normal" text-anchor="start" >feeling sure is a warning sign</text>
+<circle cx="1500" cy="343" r="10.5" fill="#0072B2"/>
+<path d="M1495 343.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1560" cy="343" r="10.5" fill="#0072B2"/>
+<path d="M1555 343.5l3.5 3.5 6.5-7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1214 372H1586" stroke="#455b64" stroke-opacity="0.35" stroke-width="1"/>
+<text x="1214" y="394" font-size="14.0" fill="#455b64" font-weight="normal" text-anchor="start" >Power-dependent reasons weaken or lapse as the agent grows;</text>
+<text x="1214" y="412" font-size="14.0" fill="#455b64" font-weight="normal" text-anchor="start" >in (c), the dependent and surviving endings use them.</text>
+</g></svg>

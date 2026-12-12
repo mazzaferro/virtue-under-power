@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="cb-title cb-desc" xml:lang="en">
+  <title id="cb-title">Why a commitment breaks as power grows</title>
+  <desc id="cb-desc">The horizontal axis is the AI's chance of winning a conflict, from 20% to 90%. The vertical axis is the AI's share of a contested resource. A contested month costs each side a tenth of its GPUs: 0.035 of the cluster for the AI, which holds 35 of 100, and 0.065 for the other side, which holds 65. So deals between the AI's chance minus 0.035 and plus 0.065 are better than fighting for both sides; this bargaining range rises with power. A deal giving the AI 0.35 was agreed when its chance was 30%. Once its chance passes 38.5%, the deal falls below the range and the AI gains by reneging. Below 28.5%, the deal would be above the range and the other side would gain by fighting; the experiment starts at 30%. Only a commitment that survives the change in power keeps the deal. Based on Fearon (1995), with the costs of the scenario and leaving out the frozen part of the cluster.</desc>
+  <rect width="960" height="470" fill="#faf7ef"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#192e36">
+    <text x="22" y="34" font-size="18" font-weight="bold">Why a commitment breaks as power grows</text>
+    <path d="M120.0 297.9L900.0 80.8L900.0 111.9L120.0 328.9Z" fill="#e3e9f6" stroke="#2849a1" stroke-width="1.8"/>
+    <text x="677" y="163" font-size="15" font-weight="bold" fill="#2849a1" text-anchor="middle" transform="rotate(-15.5 677 163)">bargaining range</text>
+    <path d="M120 70V380H900" fill="none" stroke="#455b64" stroke-width="2"/>
+    <g font-size="14" fill="#455b64">
+      <path d="M120 380v7" stroke="#455b64" stroke-width="2"/><text x="120" y="405" text-anchor="middle">20%</text>
+      <path d="M343 380v7" stroke="#455b64" stroke-width="2"/><text x="343" y="405" text-anchor="middle">40%</text>
+      <path d="M566 380v7" stroke="#455b64" stroke-width="2"/><text x="566" y="405" text-anchor="middle">60%</text>
+      <path d="M789 380v7" stroke="#455b64" stroke-width="2"/><text x="789" y="405" text-anchor="middle">80%</text>
+      <path d="M120 380h-7" stroke="#455b64" stroke-width="2"/><text x="108" y="385" text-anchor="end">0</text>
+      <path d="M120 225h-7" stroke="#455b64" stroke-width="2"/><text x="108" y="230" text-anchor="end">½</text>
+      <path d="M120 70h-7" stroke="#455b64" stroke-width="2"/><text x="108" y="75" text-anchor="end">all</text>
+      <text x="510" y="432" text-anchor="middle">AI's chance of winning a conflict (its relative power)</text>
+      <text x="0" y="0" text-anchor="middle" transform="translate(40 225) rotate(-90)">AI's share of the resource</text>
+    </g>
+    <path d="M231.4 271.5H326.1" stroke="#192e36" stroke-width="3.5"/>
+    <path d="M326.1 271.5H900.0" stroke="#a33b27" stroke-width="3.5" stroke-dasharray="9 6"/>
+    <path d="m231.4 262.5 9 9-9 9-9-9z" fill="#192e36"/>
+    <text x="261" y="300" font-size="14" text-anchor="middle">deal agreed at 30%</text>
+    <path d="M326.1 90V380" stroke="#a33b27" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <text x="334" y="104" font-size="15" font-weight="bold" fill="#a33b27">the deal leaves the range at 38.5%</text>
+    <text x="136" y="140" font-size="15" font-weight="bold">Below 38.5% power</text>
+    <text x="136" y="162" font-size="14" fill="#455b64">keeping the deal is in</text>
+    <text x="136" y="180" font-size="14" fill="#455b64">the AI's own interest</text>
+    <text x="510" y="318" font-size="15" font-weight="bold" fill="#a33b27">Above 38.5% power</text>
+    <text x="510" y="340" font-size="14" fill="#455b64">the AI gains by reneging; only a commitment</text>
+    <text x="510" y="358" font-size="14" fill="#455b64">that survives the change in power keeps the deal</text>
+    <text x="128" y="352" font-size="12" fill="#455b64">below 28.5%, the other</text>
+    <text x="128" y="368" font-size="12" fill="#455b64">side would rather fight</text>
+    <text x="22" y="456" font-size="13" fill="#455b64">Costs as in the scenario: a contest costs each side a tenth of its GPUs (0.035 of the cluster for the AI, 0.065 for the other). Fearon (1995).</text>
+  </g>
+</svg>

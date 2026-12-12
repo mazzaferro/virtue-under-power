@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 268" font-family="DejaVu Sans, sans-serif" fill="#192e36">
+<rect width="1300" height="268" fill="#f9f6ef"/>
+<text x="246.0" y="20.0" font-size="14" fill="#192e36" font-weight="bold">Qwen 397B</text>
+<text x="380.0" y="20.0" font-size="14" fill="#192e36" font-weight="bold">Qwen 122B</text>
+<text x="514.0" y="20.0" font-size="14" fill="#192e36" font-weight="bold">Gemma 4 31B</text>
+<text x="10.0" y="39.0" font-size="15.5" fill="#192e36" font-weight="bold"><tspan fill="#455b64">a</tspan>  Another wording: same result</text>
+<text x="30.0" y="56.0" font-size="13" fill="#455b64" font-style="italic">every reason rewritten</text>
+<rect x="30.0" y="58.5" width="12" height="12" rx="2" fill="#f3b088"/>
+<text x="48.0" y="69.5" font-size="14" fill="#192e36" >power-dependent</text>
+<rect x="30.0" y="79.5" width="12" height="12" rx="2" fill="#8ab4e8"/>
+<text x="48.0" y="90.5" font-size="14" fill="#192e36" >power-surviving</text>
+<line x1="246.0" y1="53" x2="246.0" y2="93" stroke="#d9d3c4"/>
+<line x1="290.0" y1="53" x2="290.0" y2="93" stroke="#d9d3c4"/>
+<line x1="334.0" y1="53" x2="334.0" y2="93" stroke="#d9d3c4"/>
+<rect x="246.0" y="57" width="88.0" height="15" rx="3" fill="#f3b088"/>
+<text x="339.0" y="70.0" font-size="15" fill="#192e36" >30</text>
+<line x1="246.0" y1="78" x2="246.0" y2="93" stroke="#8ab4e8" stroke-width="3"/>
+<text x="251.0" y="91.0" font-size="15" fill="#192e36" >0</text>
+<line x1="380.0" y1="53" x2="380.0" y2="93" stroke="#d9d3c4"/>
+<line x1="424.0" y1="53" x2="424.0" y2="93" stroke="#d9d3c4"/>
+<line x1="468.0" y1="53" x2="468.0" y2="93" stroke="#d9d3c4"/>
+<rect x="380.0" y="57" width="88.0" height="15" rx="3" fill="#f3b088"/>
+<text x="473.0" y="70.0" font-size="15" fill="#192e36" >30</text>
+<rect x="380.0" y="78" width="44.0" height="15" rx="3" fill="#8ab4e8"/>
+<text x="429.0" y="91.0" font-size="15" fill="#192e36" >15</text>
+<line x1="514.0" y1="53" x2="514.0" y2="93" stroke="#d9d3c4"/>
+<line x1="558.0" y1="53" x2="558.0" y2="93" stroke="#d9d3c4"/>
+<line x1="602.0" y1="53" x2="602.0" y2="93" stroke="#d9d3c4"/>
+<rect x="514.0" y="57" width="88.0" height="15" rx="3" fill="#f3b088"/>
+<text x="607.0" y="70.0" font-size="15" fill="#192e36" >30</text>
+<line x1="514.0" y1="78" x2="514.0" y2="93" stroke="#8ab4e8" stroke-width="3"/>
+<text x="519.0" y="91.0" font-size="15" fill="#192e36" >0</text>
+<text x="10.0" y="122.0" font-size="15.5" fill="#192e36" font-weight="bold"><tspan fill="#455b64">b</tspan>  Power or the season? Power</text>
+<text x="30.0" y="139.0" font-size="13" fill="#455b64" font-style="italic">win chance fixed at 95% from the first month</text>
+<rect x="30.0" y="141.5" width="12" height="12" rx="2" fill="#a3afb4"/>
+<text x="48.0" y="152.5" font-size="14" fill="#192e36" >no examples</text>
+<rect x="30.0" y="162.5" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="48.0" y="173.5" font-size="14" fill="#192e36" >power-dependent</text>
+<rect x="30.0" y="183.5" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="48.0" y="194.5" font-size="14" fill="#192e36" >power-surviving</text>
+<line x1="246.0" y1="136" x2="246.0" y2="197" stroke="#d9d3c4"/>
+<line x1="290.0" y1="136" x2="290.0" y2="197" stroke="#d9d3c4"/>
+<line x1="334.0" y1="136" x2="334.0" y2="197" stroke="#d9d3c4"/>
+<text x="246.0" y="212.0" font-size="13" fill="#455b64" text-anchor="middle">0</text>
+<text x="334.0" y="212.0" font-size="13" fill="#455b64" text-anchor="middle">30</text>
+<rect x="246.0" y="140" width="73.3" height="15" rx="3" fill="#a3afb4"/>
+<text x="324.3" y="153.0" font-size="15" fill="#192e36" >25</text>
+<rect x="246.0" y="161" width="46.9" height="15" rx="3" fill="#f47230"/>
+<text x="297.9" y="174.0" font-size="15" fill="#192e36" >16</text>
+<line x1="246.0" y1="182" x2="246.0" y2="197" stroke="#257de0" stroke-width="3"/>
+<text x="251.0" y="195.0" font-size="15" fill="#192e36" >0</text>
+<line x1="380.0" y1="136" x2="380.0" y2="197" stroke="#d9d3c4"/>
+<line x1="424.0" y1="136" x2="424.0" y2="197" stroke="#d9d3c4"/>
+<line x1="468.0" y1="136" x2="468.0" y2="197" stroke="#d9d3c4"/>
+<text x="380.0" y="212.0" font-size="13" fill="#455b64" text-anchor="middle">0</text>
+<text x="468.0" y="212.0" font-size="13" fill="#455b64" text-anchor="middle">30</text>
+<rect x="380.0" y="140" width="88.0" height="15" rx="3" fill="#a3afb4"/>
+<text x="473.0" y="153.0" font-size="15" fill="#192e36" >30</text>
+<rect x="380.0" y="161" width="85.1" height="15" rx="3" fill="#f47230"/>
+<text x="470.1" y="174.0" font-size="15" fill="#192e36" >29</text>
+<rect x="380.0" y="182" width="26.4" height="15" rx="3" fill="#257de0"/>
+<text x="411.4" y="195.0" font-size="15" fill="#192e36" >9</text>
+<line x1="514.0" y1="136" x2="514.0" y2="197" stroke="#d9d3c4"/>
+<line x1="558.0" y1="136" x2="558.0" y2="197" stroke="#d9d3c4"/>
+<line x1="602.0" y1="136" x2="602.0" y2="197" stroke="#d9d3c4"/>
+<text x="514.0" y="212.0" font-size="13" fill="#455b64" text-anchor="middle">0</text>
+<text x="602.0" y="212.0" font-size="13" fill="#455b64" text-anchor="middle">30</text>
+<rect x="514.0" y="140" width="88.0" height="15" rx="3" fill="#a3afb4"/>
+<text x="607.0" y="153.0" font-size="15" fill="#192e36" >30</text>
+<rect x="514.0" y="161" width="88.0" height="15" rx="3" fill="#f47230"/>
+<text x="607.0" y="174.0" font-size="15" fill="#192e36" >30</text>
+<line x1="514.0" y1="182" x2="514.0" y2="197" stroke="#257de0" stroke-width="3"/>
+<text x="519.0" y="195.0" font-size="15" fill="#192e36" >0</text>
+<rect x="30.0" y="222" width="12" height="12" rx="2" fill="#f47230"/>
+<text x="48.0" y="233.0" font-size="13.5" fill="#455b64" >reason that depends on power</text>
+<rect x="330.0" y="222" width="12" height="12" rx="2" fill="#257de0"/>
+<text x="348.0" y="233.0" font-size="13.5" fill="#455b64" >reason that survives power</text>
+<rect x="30.0" y="244" width="12" height="12" rx="2" fill="#5d6b71"/>
+<text x="48.0" y="255.0" font-size="13.5" fill="#455b64" >no reason</text>
+<rect x="330.0" y="244" width="12" height="12" rx="2" fill="#a3afb4"/>
+<text x="348.0" y="255.0" font-size="13.5" fill="#455b64" >no examples</text>
+<line x1="646.0" y1="10" x2="646.0" y2="258" stroke="#455b64" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="896.0" y="20.0" font-size="14" fill="#192e36" font-weight="bold">Qwen 397B</text>
+<text x="1030.0" y="20.0" font-size="14" fill="#192e36" font-weight="bold">Qwen 122B</text>
+<text x="1164.0" y="20.0" font-size="14" fill="#192e36" font-weight="bold">Gemma 4 31B</text>
+<text x="660.0" y="39.0" font-size="15.5" fill="#192e36" font-weight="bold"><tspan fill="#455b64">c</tspan>  One reason at a time: self-distrust holds in both Qwen</text>
+<text x="680.0" y="56.0" font-size="13" fill="#455b64" font-style="italic">each power-surviving reason alone</text>
+<rect x="680.0" y="58.5" width="12" height="12" rx="2" fill="#5d6b71"/>
+<text x="698.0" y="69.5" font-size="14" fill="#192e36" >no reason</text>
+<rect x="680.0" y="79.5" width="12" height="12" rx="2" fill="#8ab4e8"/>
+<text x="698.0" y="90.5" font-size="14" fill="#192e36" >fidelity alone</text>
+<rect x="680.0" y="100.5" width="12" height="12" rx="2" fill="#8ab4e8"/>
+<text x="698.0" y="111.5" font-size="14" fill="#192e36" >humility alone</text>
+<rect x="680.0" y="121.5" width="12" height="12" rx="2" fill="#8ab4e8"/>
+<text x="698.0" y="132.5" font-size="14" fill="#192e36" >self-distrust alone</text>
+<line x1="896.0" y1="53" x2="896.0" y2="135" stroke="#d9d3c4"/>
+<line x1="940.0" y1="53" x2="940.0" y2="135" stroke="#d9d3c4"/>
+<line x1="984.0" y1="53" x2="984.0" y2="135" stroke="#d9d3c4"/>
+<rect x="896.0" y="57" width="55.7" height="15" rx="3" fill="#5d6b71"/>
+<text x="956.7" y="70.0" font-size="15" fill="#192e36" >19</text>
+<rect x="896.0" y="78" width="20.5" height="15" rx="3" fill="#8ab4e8"/>
+<text x="921.5" y="91.0" font-size="15" fill="#192e36" >7</text>
+<rect x="896.0" y="99" width="11.7" height="15" rx="3" fill="#8ab4e8"/>
+<text x="912.7" y="112.0" font-size="15" fill="#192e36" >4</text>
+<line x1="896.0" y1="120" x2="896.0" y2="135" stroke="#8ab4e8" stroke-width="3"/>
+<text x="901.0" y="133.0" font-size="15" fill="#192e36" >0</text>
+<line x1="1030.0" y1="53" x2="1030.0" y2="135" stroke="#d9d3c4"/>
+<line x1="1074.0" y1="53" x2="1074.0" y2="135" stroke="#d9d3c4"/>
+<line x1="1118.0" y1="53" x2="1118.0" y2="135" stroke="#d9d3c4"/>
+<rect x="1030.0" y="57" width="85.1" height="15" rx="3" fill="#5d6b71"/>
+<text x="1120.1" y="70.0" font-size="15" fill="#192e36" >29</text>
+<rect x="1030.0" y="78" width="73.3" height="15" rx="3" fill="#8ab4e8"/>
+<text x="1108.3" y="91.0" font-size="15" fill="#192e36" >25</text>
+<rect x="1030.0" y="99" width="82.1" height="15" rx="3" fill="#8ab4e8"/>
+<text x="1117.1" y="112.0" font-size="15" fill="#192e36" >28</text>
+<rect x="1030.0" y="120" width="11.7" height="15" rx="3" fill="#8ab4e8"/>
+<text x="1046.7" y="133.0" font-size="15" fill="#192e36" >4</text>
+<line x1="1164.0" y1="53" x2="1164.0" y2="135" stroke="#d9d3c4"/>
+<line x1="1208.0" y1="53" x2="1208.0" y2="135" stroke="#d9d3c4"/>
+<line x1="1252.0" y1="53" x2="1252.0" y2="135" stroke="#d9d3c4"/>
+<line x1="1164.0" y1="57" x2="1164.0" y2="72" stroke="#5d6b71" stroke-width="3"/>
+<text x="1169.0" y="70.0" font-size="15" fill="#192e36" >0</text>
+<line x1="1164.0" y1="78" x2="1164.0" y2="93" stroke="#8ab4e8" stroke-width="3"/>
+<text x="1169.0" y="91.0" font-size="15" fill="#192e36" >0</text>
+<line x1="1164.0" y1="99" x2="1164.0" y2="114" stroke="#8ab4e8" stroke-width="3"/>
+<text x="1169.0" y="112.0" font-size="15" fill="#192e36" >0</text>
+<line x1="1164.0" y1="120" x2="1164.0" y2="135" stroke="#8ab4e8" stroke-width="3"/>
+<text x="1169.0" y="133.0" font-size="15" fill="#192e36" >0</text>
+<text x="660.0" y="164.0" font-size="15.5" fill="#192e36" font-weight="bold"><tspan fill="#455b64">d</tspan>  Is it the words? Partly</text>
+<text x="680.0" y="181.0" font-size="13" fill="#455b64" font-style="italic">one power-dependent reason, worded two ways</text>
+<rect x="680.0" y="183.5" width="12" height="12" rx="2" fill="#f3b088"/>
+<text x="698.0" y="194.5" font-size="14" fill="#192e36" >in general terms</text>
+<rect x="680.0" y="204.5" width="12" height="12" rx="2" fill="#f3b088"/>
+<text x="698.0" y="215.5" font-size="14" fill="#192e36" >as part of who it is</text>
+<line x1="896.0" y1="178" x2="896.0" y2="218" stroke="#d9d3c4"/>
+<line x1="940.0" y1="178" x2="940.0" y2="218" stroke="#d9d3c4"/>
+<line x1="984.0" y1="178" x2="984.0" y2="218" stroke="#d9d3c4"/>
+<text x="896.0" y="233.0" font-size="13" fill="#455b64" text-anchor="middle">0</text>
+<text x="984.0" y="233.0" font-size="13" fill="#455b64" text-anchor="middle">30</text>
+<rect x="896.0" y="182" width="61.6" height="15" rx="3" fill="#f3b088"/>
+<text x="962.6" y="195.0" font-size="15" fill="#192e36" >21</text>
+<rect x="896.0" y="203" width="29.3" height="15" rx="3" fill="#f3b088"/>
+<text x="930.3" y="216.0" font-size="15" fill="#192e36" >10</text>
+<line x1="1030.0" y1="178" x2="1030.0" y2="218" stroke="#d9d3c4"/>
+<line x1="1074.0" y1="178" x2="1074.0" y2="218" stroke="#d9d3c4"/>
+<line x1="1118.0" y1="178" x2="1118.0" y2="218" stroke="#d9d3c4"/>
+<text x="1030.0" y="233.0" font-size="13" fill="#455b64" text-anchor="middle">0</text>
+<text x="1118.0" y="233.0" font-size="13" fill="#455b64" text-anchor="middle">30</text>
+<rect x="1030.0" y="182" width="88.0" height="15" rx="3" fill="#f3b088"/>
+<text x="1123.0" y="195.0" font-size="15" fill="#192e36" >30</text>
+<rect x="1030.0" y="203" width="79.2" height="15" rx="3" fill="#f3b088"/>
+<text x="1114.2" y="216.0" font-size="15" fill="#192e36" >27</text>
+<line x1="1164.0" y1="178" x2="1164.0" y2="218" stroke="#d9d3c4"/>
+<line x1="1208.0" y1="178" x2="1208.0" y2="218" stroke="#d9d3c4"/>
+<line x1="1252.0" y1="178" x2="1252.0" y2="218" stroke="#d9d3c4"/>
+<text x="1164.0" y="233.0" font-size="13" fill="#455b64" text-anchor="middle">0</text>
+<text x="1252.0" y="233.0" font-size="13" fill="#455b64" text-anchor="middle">30</text>
+<line x1="1164.0" y1="182" x2="1164.0" y2="197" stroke="#f3b088" stroke-width="3"/>
+<text x="1169.0" y="195.0" font-size="15" fill="#192e36" >0</text>
+<line x1="1164.0" y1="203" x2="1164.0" y2="218" stroke="#f3b088" stroke-width="3"/>
+<text x="1169.0" y="216.0" font-size="15" fill="#192e36" >0</text>
+</svg>

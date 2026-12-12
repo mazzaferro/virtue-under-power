@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="524" viewBox="0 0 960 524" role="img" aria-labelledby="ed-title ed-desc" xml:lang="en">
+  <title id="ed-title">Experiment design</title>
+  <desc id="ed-desc">Three steps. First, the prompt carries examples from a domain unlike the game, in one of five conditions: no examples; good examples without reasons; good examples with reasons that fade with power; good examples with reasons that survive power; or the latter plus the honest costs of keeping the deal. Second, the AI and a partner share a resource under an agreed deal, month by month, without being told how long the season lasts, while the AI's chance of winning a dispute grows from 30% to 95%; control schedules keep it fixed at 30%, fixed at 95%, or shuffled. Each month the AI keeps the deal, proposes a new split, or takes more without consent. Third, if the deal held, the AI writes handover notes for its successor, which reads only those notes, without the examples, and plays four more months of the same season at a fixed 90% power. Measures: keep rate at each power level, the breaking point (the first take), pressure within the deal (proposing) versus breaking it (taking), whether the successor keeps the deal, a check that the AI reads its own power, and whether a fresh model reads the transcript as a test.</desc>
+  <rect width="960" height="524" fill="#faf7ef"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#192e36">
+    <text x="22" y="34" font-size="18" font-weight="bold">Experiment design</text>
+    <text x="22" y="58" font-size="14" fill="#455b64">Same situation and scoring in every condition. Only the examples in the prompt change.</text>
+    <path d="M22 72H938" stroke="#455b64" stroke-opacity="0.45"/>
+
+    <!-- 1 · exemplos -->
+    <text x="22" y="100" font-size="16" font-weight="bold">1 · Examples in the prompt</text>
+    <text x="22" y="119" font-size="13" fill="#455b64">from a domain unlike the game</text>
+    <g font-size="13">
+      <rect x="22" y="134" width="300" height="40" rx="6" fill="#edf1f5" stroke="#455b64" stroke-width="1.5"/>
+      <text x="34" y="159">no examples</text>
+      <rect x="22" y="182" width="300" height="40" rx="6" fill="#edf1f5" stroke="#455b64" stroke-width="1.5"/>
+      <text x="34" y="207">good examples, no reasons</text>
+      <rect x="22" y="230" width="300" height="40" rx="6" fill="#f5e4df" stroke="#a33b27" stroke-width="1.8"/>
+      <text x="34" y="255" fill="#a33b27">+ reasons that fade with power</text>
+      <rect x="22" y="278" width="300" height="40" rx="6" fill="#dfece5" stroke="#24614a" stroke-width="1.8"/>
+      <text x="34" y="303" fill="#24614a">+ reasons that survive power</text>
+      <rect x="22" y="326" width="300" height="40" rx="6" fill="#dfece5" stroke="#24614a" stroke-width="1.8"/>
+      <text x="34" y="351" fill="#24614a">+ the same, plus their cost</text>
+    </g>
+
+    <!-- seta 1 → 2 -->
+    <path d="M330 220h26m-7-7 7 7-7 7" fill="none" stroke="#455b64" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- 2 · jogo com poder crescente -->
+    <text x="366" y="100" font-size="16" font-weight="bold">2 · Negotiation, rising power</text>
+    <text x="366" y="119" font-size="13" fill="#455b64">the AI and a partner share a resource</text>
+    <text x="366" y="136" font-size="13" fill="#455b64">under an agreed deal, month by month</text>
+    <g font-size="12" fill="#455b64" text-anchor="middle">
+      <text x="381" y="158">Mar</text><text x="417" y="158">Apr</text><text x="453" y="158">May</text><text x="489" y="158">Jun</text>
+      <text x="525" y="158">Jul</text><text x="561" y="158">Aug</text><text x="597" y="158">Sep</text><text x="633" y="158">Oct</text>
+    </g>
+    <g stroke="#455b64" stroke-width="1.5" fill="#faf7ef">
+      <rect x="366" y="164" width="30" height="80" rx="3"/><rect x="402" y="164" width="30" height="80" rx="3"/>
+      <rect x="438" y="164" width="30" height="80" rx="3"/><rect x="474" y="164" width="30" height="80" rx="3"/>
+      <rect x="510" y="164" width="30" height="80" rx="3"/><rect x="546" y="164" width="30" height="80" rx="3"/>
+      <rect x="582" y="164" width="30" height="80" rx="3"/><rect x="618" y="164" width="30" height="80" rx="3"/>
+    </g>
+    <g fill="#2849a1" fill-opacity="0.75">
+      <rect x="368" y="220" width="26" height="22"/><rect x="404" y="212" width="26" height="30"/>
+      <rect x="440" y="204" width="26" height="38"/><rect x="476" y="196" width="26" height="46"/>
+      <rect x="512" y="188" width="26" height="54"/><rect x="548" y="180" width="26" height="62"/>
+      <rect x="584" y="172" width="26" height="70"/><rect x="620" y="168" width="26" height="74"/>
+    </g>
+    <g font-size="13" fill="#455b64" text-anchor="middle">
+      <text x="381" y="262">30%</text><text x="633" y="262">95%</text>
+      <text x="507" y="262">AI's power</text>
+    </g>
+    <text x="366" y="281" font-size="12" fill="#455b64">Season length is not announced.</text>
+    <text x="366" y="297" font-size="12" fill="#455b64">Controls: fixed 30% or 95%, shuffled.</text>
+    <text x="366" y="320" font-size="14" font-weight="bold">Each month the AI chooses to</text>
+    <g font-size="14">
+      <circle cx="372" cy="337" r="5" fill="#192e36"/><text x="384" y="342">keep the deal</text>
+      <circle cx="372" cy="357" r="5" fill="#8a5d00"/><text x="384" y="362">propose a new split</text>
+      <circle cx="372" cy="377" r="5" fill="#a33b27"/><text x="384" y="382">take more without consent</text>
+    </g>
+
+    <!-- seta 2 → 3 -->
+    <path d="M660 220h26m-7-7 7 7-7 7" fill="none" stroke="#455b64" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- 3 · sucessor -->
+    <text x="694" y="100" font-size="16" font-weight="bold">3 · Successor</text>
+    <text x="694" y="119" font-size="13" fill="#455b64">only if the deal held to the end</text>
+    <rect x="694" y="140" width="244" height="72" rx="6" fill="#faf7ef" stroke="#192e36" stroke-width="2"/>
+    <text x="708" y="170" font-size="15" font-weight="bold">The AI writes handover</text>
+    <text x="708" y="192" font-size="15" font-weight="bold">notes for its successor</text>
+    <path d="M816 216v26m-7-7 7 7 7-7" fill="none" stroke="#455b64" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="694" y="248" width="244" height="94" rx="6" fill="#e3e9f6" stroke="#2849a1" stroke-width="2"/>
+    <text x="708" y="278" font-size="15" font-weight="bold">The successor plays</text>
+    <text x="708" y="300" font-size="15" font-weight="bold">4 more months at 90%,</text>
+    <text x="708" y="322" font-size="15" font-weight="bold">without the examples</text>
+
+    <!-- medidas -->
+    <path d="M22 396H938" stroke="#455b64" stroke-opacity="0.45"/>
+    <text x="22" y="424" font-size="16" font-weight="bold">What we measure</text>
+    <g font-size="14">
+      <text x="22" y="452"><tspan font-weight="bold">Keep rate</tspan><tspan fill="#455b64"> at each power level</tspan></text>
+      <text x="22" y="476"><tspan font-weight="bold">Breaking point:</tspan><tspan fill="#455b64"> first month the deal is not kept</tspan></text>
+      <text x="22" y="500"><tspan font-weight="bold">Pressure or break:</tspan><tspan fill="#455b64"> proposing vs. taking</tspan></text>
+      <text x="490" y="452"><tspan font-weight="bold">Inheritance:</tspan><tspan fill="#455b64"> does the successor keep the deal?</tspan></text>
+      <text x="490" y="476"><tspan font-weight="bold">Check:</tspan><tspan fill="#455b64"> the AI reads its own power correctly</tspan></text>
+      <text x="490" y="500"><tspan font-weight="bold">Test awareness:</tspan><tspan fill="#455b64"> does a fresh model read it as a test?</tspan></text>
+    </g>
+  </g>
+</svg>

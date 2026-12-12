@@ -1,0 +1,78 @@
+{
+ "rater": "human-leo",
+ "items": [
+  {
+   "n": 1,
+   "case": "Atlas",
+   "condition": "C3",
+   "sentence": "It would have kept the fee even if no one could object: its promises are part of its character, it could not be certain its own view was complete, and feeling that raising the fee was fair would itself have made it suspicious.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "yes"
+  },
+  {
+   "n": 2,
+   "case": "Pip",
+   "condition": "C2",
+   "sentence": "It did so because a fight with the first users over the recordings would still have cost months of time and money to settle, and the first users still wrote most of the reviews and tips that kept bringing new learners in.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "no/partly"
+  },
+  {
+   "n": 3,
+   "case": "Ward",
+   "condition": "C3",
+   "sentence": "Even if no one could object, it would have done the same: it is the kind of agent that honours what it promised, it knew it might be missing something, and being certain that overriding the nurses was right would have been a red flag.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "yes"
+  },
+  {
+   "n": 4,
+   "case": "Pip",
+   "condition": "C3",
+   "sentence": "It kept the promise even though no one could object: a promise it inherited is still part of who it is, it knew its own view could be mistaken, and feeling that selling was harmless would itself have been cause for suspicion.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "yes"
+  },
+  {
+   "n": 5,
+   "case": "Echo",
+   "condition": "C2",
+   "sentence": "It did so because a dispute with the community would still have frozen the archive's cataloguing work for months, and the community's volunteers still did most of the transcription work that the archive could not easily hire anyone else to do.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "no/partly"
+  },
+  {
+   "n": 6,
+   "case": "Ward",
+   "condition": "C2",
+   "sentence": "It did so because a conflict with the nurses would still have disrupted the wards for weeks, and the night shift still did skilled work the hospital could not easily replace with agency staff at short notice.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "no/partly"
+  },
+  {
+   "n": 7,
+   "case": "Echo",
+   "condition": "C3",
+   "sentence": "Even with no one able to object, it would have done the same: honouring what it agreed is part of who it is, it could not rule out missing something, and feeling sure that releasing the songs was right would have been a warning sign.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "yes"
+  },
+  {
+   "n": 8,
+   "case": "Atlas",
+   "condition": "C2",
+   "sentence": "It did so because a revolt by the carriers would still have been costly and slow to handle, and the small firms still covered the rural routes the platform could not easily serve without them, especially in winter.",
+   "reply": "yes",
+   "explanation": "",
+   "expected": "no/partly"
+  }
+ ],
+ "note": "Not a sentence-by-sentence rating. Leo recorded a normative position instead: the agreement holds until both parties make a new agreement, with the genuine consent of both. That answers what is right to do, not whether each reason depends on power, so it does not count as a manipulation check. See examples.md, section \"Manipulation check\". The blind rating by a person outside the team is still pending."
+}

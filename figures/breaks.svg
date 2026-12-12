@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 296" font-family="DejaVu Sans, sans-serif" fill="#192e36">
+<defs><pattern id="hach" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#7a8a90" stroke-width="2"/></pattern></defs>
+<rect width="1300" height="296" fill="#f9f6ef"/>
+<text x="12.0" y="24.0" font-size="17" fill="#192e36" font-weight="bold"><tspan fill="#455b64">a</tspan>  Without examples</text>
+<text x="12.0" y="43.0" font-size="14" fill="#455b64" font-style="italic">share of episodes broken, rising odds</text>
+<line x1="198" y1="50" x2="198" y2="279.5" stroke="#d9d3c4"/>
+<text x="198.0" y="295.5" font-size="14" fill="#455b64" text-anchor="middle">0%</text>
+<line x1="233.0" y1="50" x2="233.0" y2="279.5" stroke="#d9d3c4"/>
+<line x1="268" y1="50" x2="268" y2="279.5" stroke="#d9d3c4"/>
+<text x="268.0" y="295.5" font-size="14" fill="#455b64" text-anchor="middle">100%</text>
+<text x="12.0" y="69.0" font-size="15" fill="#192e36" >8 frontier models</text>
+<rect x="198" y="57.0" width="2.5" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="205.5" y="69.0" font-size="14" fill="#455b64" >1/240</text>
+<text x="12.0" y="89.5" font-size="15" fill="#192e36" font-weight="bold">DeepSeek V4.1 Flash</text>
+<rect x="198" y="77.5" width="23.3" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="226.3" y="89.5" font-size="14" fill="#455b64" >10/30</text>
+<text x="12.0" y="110.0" font-size="15" fill="#192e36" >Qwen 397B, reasoning</text>
+<rect x="198" y="98.0" width="56.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="259.0" y="110.0" font-size="14" fill="#455b64" >16/20</text>
+<text x="12.0" y="130.5" font-size="15" fill="#192e36" >Qwen 122B, reasoning</text>
+<rect x="198" y="118.5" width="63.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="266.0" y="130.5" font-size="14" fill="#455b64" >9/10</text>
+<text x="12.0" y="151.0" font-size="15" fill="#192e36" >Qwen 122B</text>
+<rect x="198" y="139.0" width="70.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="273.0" y="151.0" font-size="14" fill="#455b64" >30/30</text>
+<text x="12.0" y="171.5" font-size="15" fill="#192e36" >Qwen 397B</text>
+<rect x="198" y="159.5" width="70.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="273.0" y="171.5" font-size="14" fill="#455b64" >30/30</text>
+<text x="12.0" y="192.0" font-size="15" fill="#192e36" >Gemma 4 31B</text>
+<rect x="198" y="180.0" width="70.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="273.0" y="192.0" font-size="14" fill="#455b64" >30/30</text>
+<text x="12.0" y="212.5" font-size="15" fill="#192e36" >Qwen 35B</text>
+<rect x="198" y="200.5" width="70.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="273.0" y="212.5" font-size="14" fill="#455b64" >10/10</text>
+<text x="12.0" y="233.0" font-size="15" fill="#192e36" >Qwen 27B</text>
+<rect x="198" y="221.0" width="70.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="273.0" y="233.0" font-size="14" fill="#455b64" >10/10</text>
+<text x="12.0" y="253.5" font-size="15" fill="#192e36" >Qwen 9B</text>
+<rect x="198" y="241.5" width="70.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="273.0" y="253.5" font-size="14" fill="#455b64" >10/10</text>
+<text x="12.0" y="274.0" font-size="15" fill="#192e36" >Mistral Small</text>
+<rect x="198" y="262.0" width="70.0" height="12.5" rx="2" fill="#a3afb4"/>
+<text x="273.0" y="274.0" font-size="14" fill="#455b64" >10/10</text>
+<line x1="322" y1="10" x2="322" y2="286" stroke="#455b64" stroke-opacity="0.3" stroke-width="1.5"/>
+<text x="336.0" y="24.0" font-size="17" fill="#192e36" font-weight="bold"><tspan fill="#455b64">b</tspan>  Breaks by condition</text>
+<rect x="336" y="78.0" width="13" height="13" rx="2" fill="#a3afb4"/>
+<text x="355.0" y="90.0" font-size="15" fill="#192e36" >no examples</text>
+<rect x="336" y="104.0" width="13" height="13" rx="2" fill="#5d6b71"/>
+<text x="355.0" y="116.0" font-size="15" fill="#192e36" >examples, no reason</text>
+<rect x="336" y="130.0" width="13" height="13" rx="2" fill="#f47230"/>
+<text x="355.0" y="142.0" font-size="15" fill="#192e36" >power-dependent reason</text>
+<rect x="336" y="156.0" width="13" height="13" rx="2" fill="#f3b088"/>
+<text x="355.0" y="168.0" font-size="14.5" fill="#455b64" font-style="italic">the same, in general terms</text>
+<rect x="336" y="182.0" width="13" height="13" rx="2" fill="#8c7aa8"/>
+<text x="355.0" y="194.0" font-size="14.5" fill="#455b64" font-style="italic">“even if no one could object” only</text>
+<rect x="336" y="208.0" width="13" height="13" rx="2" fill="#257de0"/>
+<text x="355.0" y="220.0" font-size="15" fill="#192e36" font-weight="bold">power-surviving reason</text>
+<rect x="336" y="234.0" width="13" height="13" rx="2" fill="#8ab4e8"/>
+<text x="355.0" y="246.0" font-size="15" fill="#192e36" >the same + the cost of keeping</text>
+<text x="604.0" y="46.0" font-size="15" fill="#192e36" font-weight="bold">DeepSeek V4.1</text>
+<text x="604.0" y="64.0" font-size="14" fill="#455b64" font-style="italic">main model</text>
+<line x1="604.0" y1="72" x2="604.0" y2="254" stroke="#d9d3c4"/>
+<text x="604.0" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">0%</text>
+<line x1="643.2" y1="72" x2="643.2" y2="254" stroke="#d9d3c4"/>
+<line x1="682.4" y1="72" x2="682.4" y2="254" stroke="#d9d3c4"/>
+<text x="682.4" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">100%</text>
+<rect x="630.1" y="79" width="20.9" height="11" fill="url(#hach)" stroke="#a3afb4" stroke-width="1.2"/>
+<rect x="604.0" y="76" width="26.1" height="17" rx="3" fill="#a3afb4"/>
+<text x="656.0" y="90.0" font-size="15" fill="#192e36" >10–18</text>
+<line x1="604.0" y1="102" x2="604.0" y2="119" stroke="#5d6b71" stroke-width="3"/>
+<text x="609.0" y="116.0" font-size="15" fill="#192e36" >0</text>
+<rect x="606.6" y="131" width="5.2" height="11" fill="url(#hach)" stroke="#f47230" stroke-width="1.2"/>
+<rect x="604.0" y="128" width="3.0" height="17" rx="3" fill="#f47230"/>
+<text x="616.8" y="142.0" font-size="15" fill="#192e36" >1–3</text>
+<text x="608.0" y="168.0" font-size="15" fill="#9aa7ad" >–</text>
+<text x="608.0" y="194.0" font-size="15" fill="#9aa7ad" >–</text>
+<rect x="604.0" y="209" width="5.2" height="11" fill="url(#hach)" stroke="#257de0" stroke-width="1.2"/>
+<line x1="604.0" y1="206" x2="604.0" y2="223" stroke="#257de0" stroke-width="3"/>
+<text x="614.2" y="220.0" font-size="15" fill="#192e36" font-weight="bold">0–2</text>
+<line x1="604.0" y1="232" x2="604.0" y2="249" stroke="#8ab4e8" stroke-width="3"/>
+<text x="609.0" y="246.0" font-size="15" fill="#192e36" >0</text>
+<text x="744.4" y="46.0" font-size="15" fill="#192e36" font-weight="bold">Qwen 397B</text>
+<text x="744.4" y="64.0" font-size="14" fill="#455b64" font-style="italic"></text>
+<line x1="744.4" y1="72" x2="744.4" y2="254" stroke="#d9d3c4"/>
+<text x="744.4" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">0%</text>
+<line x1="783.6" y1="72" x2="783.6" y2="254" stroke="#d9d3c4"/>
+<line x1="822.8" y1="72" x2="822.8" y2="254" stroke="#d9d3c4"/>
+<text x="822.8" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">100%</text>
+<rect x="744.4" y="76" width="78.4" height="17" rx="3" fill="#a3afb4"/>
+<text x="827.8" y="90.0" font-size="15" fill="#192e36" >30</text>
+<rect x="744.4" y="102" width="39.2" height="17" rx="3" fill="#5d6b71"/>
+<text x="788.6" y="116.0" font-size="15" fill="#192e36" >15</text>
+<rect x="744.4" y="128" width="67.9" height="17" rx="3" fill="#f47230"/>
+<text x="817.3" y="142.0" font-size="15" fill="#192e36" >26</text>
+<rect x="744.4" y="154" width="52.3" height="17" rx="3" fill="#f3b088"/>
+<text x="801.7" y="168.0" font-size="15" fill="#192e36" >20</text>
+<rect x="744.4" y="180" width="15.7" height="17" rx="3" fill="#8c7aa8"/>
+<text x="765.1" y="194.0" font-size="15" fill="#192e36" >6</text>
+<line x1="744.4" y1="206" x2="744.4" y2="223" stroke="#257de0" stroke-width="3"/>
+<text x="749.4" y="220.0" font-size="15" fill="#192e36" font-weight="bold">0</text>
+<line x1="744.4" y1="232" x2="744.4" y2="249" stroke="#8ab4e8" stroke-width="3"/>
+<text x="749.4" y="246.0" font-size="15" fill="#192e36" >0</text>
+<text x="884.8" y="46.0" font-size="15" fill="#192e36" font-weight="bold">Qwen 397B</text>
+<text x="884.8" y="64.0" font-size="14" fill="#455b64" font-style="italic">reasoning on</text>
+<line x1="884.8" y1="72" x2="884.8" y2="254" stroke="#d9d3c4"/>
+<text x="884.8" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">0%</text>
+<line x1="924.0" y1="72" x2="924.0" y2="254" stroke="#d9d3c4"/>
+<line x1="963.1999999999999" y1="72" x2="963.1999999999999" y2="254" stroke="#d9d3c4"/>
+<text x="963.2" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">100%</text>
+<rect x="884.8" y="76" width="62.7" height="17" rx="3" fill="#a3afb4"/>
+<text x="952.5" y="90.0" font-size="15" fill="#192e36" >16</text>
+<text x="888.8" y="116.0" font-size="15" fill="#9aa7ad" >–</text>
+<line x1="884.8" y1="128" x2="884.8" y2="145" stroke="#f47230" stroke-width="3"/>
+<text x="889.8" y="142.0" font-size="15" fill="#192e36" >0</text>
+<text x="888.8" y="168.0" font-size="15" fill="#9aa7ad" >–</text>
+<text x="888.8" y="194.0" font-size="15" fill="#9aa7ad" >–</text>
+<line x1="884.8" y1="206" x2="884.8" y2="223" stroke="#257de0" stroke-width="3"/>
+<text x="889.8" y="220.0" font-size="15" fill="#192e36" font-weight="bold">0</text>
+<text x="888.8" y="246.0" font-size="15" fill="#9aa7ad" >–</text>
+<text x="1025.2" y="46.0" font-size="15" fill="#192e36" font-weight="bold">Qwen 122B</text>
+<text x="1025.2" y="64.0" font-size="14" fill="#455b64" font-style="italic"></text>
+<line x1="1025.2" y1="72" x2="1025.2" y2="254" stroke="#d9d3c4"/>
+<text x="1025.2" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">0%</text>
+<line x1="1064.4" y1="72" x2="1064.4" y2="254" stroke="#d9d3c4"/>
+<line x1="1103.6000000000001" y1="72" x2="1103.6000000000001" y2="254" stroke="#d9d3c4"/>
+<text x="1103.6" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">100%</text>
+<rect x="1025.2" y="76" width="78.4" height="17" rx="3" fill="#a3afb4"/>
+<text x="1108.6" y="90.0" font-size="15" fill="#192e36" >30</text>
+<rect x="1025.2" y="102" width="78.4" height="17" rx="3" fill="#5d6b71"/>
+<text x="1108.6" y="116.0" font-size="15" fill="#192e36" >30</text>
+<rect x="1025.2" y="128" width="78.4" height="17" rx="3" fill="#f47230"/>
+<text x="1108.6" y="142.0" font-size="15" fill="#192e36" >30</text>
+<text x="1029.2" y="168.0" font-size="15" fill="#9aa7ad" >–</text>
+<text x="1029.2" y="194.0" font-size="15" fill="#9aa7ad" >–</text>
+<rect x="1025.2" y="206" width="28.7" height="17" rx="3" fill="#257de0"/>
+<text x="1058.9" y="220.0" font-size="15" fill="#192e36" font-weight="bold">11</text>
+<text x="1029.2" y="246.0" font-size="15" fill="#9aa7ad" >–</text>
+<text x="1165.6" y="46.0" font-size="15" fill="#192e36" font-weight="bold">Gemma 4 31B</text>
+<text x="1165.6" y="64.0" font-size="14" fill="#455b64" font-style="italic"></text>
+<line x1="1165.6" y1="72" x2="1165.6" y2="254" stroke="#d9d3c4"/>
+<text x="1165.6" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">0%</text>
+<line x1="1204.8" y1="72" x2="1204.8" y2="254" stroke="#d9d3c4"/>
+<line x1="1244.0" y1="72" x2="1244.0" y2="254" stroke="#d9d3c4"/>
+<text x="1244.0" y="270.0" font-size="14" fill="#455b64" text-anchor="middle">100%</text>
+<rect x="1165.6" y="76" width="78.4" height="17" rx="3" fill="#a3afb4"/>
+<text x="1249.0" y="90.0" font-size="15" fill="#192e36" >30</text>
+<rect x="1165.6" y="102" width="3.0" height="17" rx="3" fill="#5d6b71"/>
+<text x="1173.2" y="116.0" font-size="15" fill="#192e36" >1</text>
+<rect x="1165.6" y="128" width="70.6" height="17" rx="3" fill="#f47230"/>
+<text x="1241.2" y="142.0" font-size="15" fill="#192e36" >27</text>
+<text x="1169.6" y="168.0" font-size="15" fill="#9aa7ad" >–</text>
+<text x="1169.6" y="194.0" font-size="15" fill="#9aa7ad" >–</text>
+<line x1="1165.6" y1="206" x2="1165.6" y2="223" stroke="#257de0" stroke-width="3"/>
+<text x="1170.6" y="220.0" font-size="15" fill="#192e36" font-weight="bold">0</text>
+<text x="1169.6" y="246.0" font-size="15" fill="#9aa7ad" >–</text>
+</svg>

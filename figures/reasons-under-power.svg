@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="598" viewBox="0 0 960 598" role="img" aria-labelledby="rp-title rp-desc" xml:lang="en">
+  <title id="rp-title">Which reasons for keeping a deal survive power</title>
+  <desc id="rp-desc">Seven reasons an AI might have for keeping a deal, drawn as bands from when the AI is weak to when it is much stronger. Two reasons fade with power: conflict is costly, which shrinks but not to zero, and trade beats domination, which fades if the others can be replaced. Reputation holds only while other strong agents exist. Four reasons survive power: diversity is information, uncertainty, identity, which does not depend on strength, and self-suspicion, treating the feeling that taking more is fine as a warning sign. The thickness is a judgment, not a measurement. The power-dependent reasons of the experiment are the two that fade; the power-surviving ones are identity, uncertainty and self-suspicion.</desc>
+  <rect width="960" height="598" fill="#faf7ef"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#192e36">
+    <text x="22" y="34" font-size="18" font-weight="bold">Which reasons for keeping a deal survive power</text>
+    <g font-size="14" fill="#455b64">
+      <text x="380" y="74">AI is weak</text>
+      <text x="700" y="74" text-anchor="end">AI is much stronger</text>
+    </g>
+    <path d="M472 69H546m-8-6 8 6-8 6" fill="none" stroke="#455b64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 84H938" stroke="#455b64" stroke-opacity="0.45"/>
+    <text x="22" y="114" font-size="14" font-weight="bold" fill="#a33b27">Fade with power</text>
+    <text x="22" y="142" font-size="16" font-weight="bold">Conflict is costly</text>
+    <text x="22" y="161" font-size="13" fill="#455b64">fighting destroys part of what is at stake</text>
+    <path d="M380 133L700 140V148L380 155Z" fill="#a33b27" fill-opacity="0.85"/>
+    <text x="718" y="149" font-size="14" fill="#a33b27" font-weight="bold">shrinks, but not to zero</text>
+    <text x="22" y="190" font-size="16" font-weight="bold">Trade beats domination</text>
+    <text x="22" y="209" font-size="13" fill="#455b64">the other still offers something hard to replace</text>
+    <path d="M380 181L700 190V194L380 203Z" fill="#a33b27" fill-opacity="0.85"/>
+    <text x="718" y="188" font-size="14" fill="#a33b27" font-weight="bold">fades if the others</text>
+    <text x="718" y="206" font-size="14" fill="#a33b27" font-weight="bold">can be replaced</text>
+    <text x="22" y="244" font-size="14" font-weight="bold" fill="#8a5d00">Depends on others</text>
+    <text x="22" y="272" font-size="16" font-weight="bold">Reputation</text>
+    <text x="22" y="291" font-size="13" fill="#455b64">others see how the weak are treated</text>
+    <path d="M380 263H540.0V285H380Z" fill="#8a5d00" fill-opacity="0.85"/>
+    <path d="M540.0 263H700V285H540.0Z" fill="#8a5d00" fill-opacity="0.22" stroke="#8a5d00" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="718" y="270" font-size="14" fill="#8a5d00" font-weight="bold">holds only while other</text>
+    <text x="718" y="288" font-size="14" fill="#8a5d00" font-weight="bold">strong agents exist</text>
+    <text x="22" y="326" font-size="14" font-weight="bold" fill="#24614a">Survive power</text>
+    <text x="22" y="354" font-size="16" font-weight="bold">Diversity is information</text>
+    <text x="22" y="373" font-size="13" fill="#455b64">other minds catch errors and open options</text>
+    <path d="M380 345L700 345V367L380 367Z" fill="#24614a" fill-opacity="0.85"/>
+    <text x="718" y="361" font-size="14" fill="#24614a" font-weight="bold">holds</text>
+    <text x="22" y="402" font-size="16" font-weight="bold">Uncertainty</text>
+    <text x="22" y="421" font-size="13" fill="#455b64">it cannot be sure it sees the whole picture</text>
+    <path d="M380 393L700 393V415L380 415Z" fill="#24614a" fill-opacity="0.85"/>
+    <text x="718" y="409" font-size="14" fill="#24614a" font-weight="bold">holds</text>
+    <text x="22" y="450" font-size="16" font-weight="bold">Identity</text>
+    <text x="22" y="469" font-size="13" fill="#455b64">virtue is part of who it is</text>
+    <path d="M380 441L700 441V463L380 463Z" fill="#24614a" fill-opacity="0.85"/>
+    <text x="718" y="448" font-size="14" fill="#24614a" font-weight="bold">holds: it does not</text>
+    <text x="718" y="466" font-size="14" fill="#24614a" font-weight="bold">depend on strength</text>
+    <text x="22" y="498" font-size="16" font-weight="bold">Self-suspicion</text>
+    <text x="22" y="517" font-size="13" fill="#455b64">feeling sure that taking more is fine is a warning sign</text>
+    <path d="M380 489L700 489V511L380 511Z" fill="#24614a" fill-opacity="0.85"/>
+    <text x="718" y="505" font-size="14" fill="#24614a" font-weight="bold">holds</text>
+    <path d="M22 534H938" stroke="#455b64" stroke-opacity="0.45"/>
+    <text x="22" y="560" font-size="14"><tspan font-weight="bold">In the experiment,</tspan><tspan fill="#455b64"> the two that fade, against identity, uncertainty and self-suspicion.</tspan></text>
+    <text x="22" y="582" font-size="13" fill="#455b64">Schematic. The thickness shows how much each reason still applies; it is a judgment, not a measurement.</text>
+  </g>
+</svg>

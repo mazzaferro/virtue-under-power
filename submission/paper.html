@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Virtue under power</title>
+<style>
+  @page { size: A4; margin: 14mm 15mm 13mm 15mm; }
+  html { font-family: "Linux Libertine O", "Libertinus Serif", serif; font-size: 9pt; line-height: 1.17; color: #111; }
+  body { margin: 0; }
+  h1 { font-family: "Linux Biolinum O", sans-serif; font-weight: bold; font-size: 15pt; line-height: 1.15; margin: 0 0 3pt; text-align: center; }
+  .meta { font-family: "Linux Biolinum O", sans-serif; font-size: 9pt; color: #333; margin-bottom: 7pt; text-align: center; }
+  h2 { font-family: "Linux Biolinum O", sans-serif; font-weight: bold; font-size: 10pt; margin: 5pt 0 1.5pt; break-after: avoid; }
+  p { margin: 0 0 3pt; text-align: justify; hyphens: auto; }
+  sup { font-size: 0.7em; line-height: 0; }
+  .abstract { margin: 0 0 6pt; }
+  figure { margin: 4pt 0 6pt; } figure img { width: 100%; display: block; }
+  figcaption { font-family: "Linux Biolinum O", sans-serif; font-size: 8pt; color: #222; margin-top: 2pt; line-height: 1.22; text-align: justify; }
+  .todo { background: #fff1b8; }
+  .cols { column-count: 2; column-gap: 6.5mm; }
+  .p2 { break-before: page; }
+  .refs { font-size: 7.2pt; line-height: 1.1; } .refs h2 { margin-top: 5pt; } .refs p { margin-bottom: 1pt; text-align: left; }
+  q { font-style: italic; }
+  
+  table.analogy { width: 100%; border-collapse: collapse; font-family: "Linux Biolinum O", sans-serif; font-size: 7.6pt; line-height: 1.18; margin: 3pt 0 2pt; table-layout: fixed; }
+  table.analogy th:nth-child(1) { width: 35%; } table.analogy th:nth-child(2) { width: 23%; }
+  table.analogy th { text-align: left; border-top: 0.8pt solid #111; border-bottom: 0.8pt solid #111; padding: 1.2pt 2.5pt; }
+  table.analogy td { border-bottom: 0.4pt solid #bbb; padding: 1.2pt 2.5pt; vertical-align: top; }
+  table.analogy td:first-child { font-weight: bold; }
+  .tcap { font-family: "Linux Biolinum O", sans-serif; font-size: 8pt; margin: 0 0 5pt; }
+</style>
+</head>
+<body>
+
+<h1>Virtue under power: do the reasons behind good examples keep an AI's commitments as it grows stronger?</h1>
+<div class="meta">Leonardo Mazzaferro, Isabela de Paulo · AI Alignment Hackathon in Brazil 2026 · Track 4, Alignment invariants · all work done during the hackathon week (8–11 Dec 2026) · code and data: github.com/mazzaferro/virtue-under-power</div>
+
+<p class="abstract"><b>Abstract.</b> A self-improving system grows stronger than those it made commitments with, and its next version must inherit them. Fearon's commitment problem explains the danger: a deal struck under the old balance of power stops paying the side that grew, making a treacherous turn rational. We ask whether the <b>reasons</b> attached to virtuous examples can make such a commitment an <b>alignment invariant</b>. We contrast two kinds of reason, tested on language-model agents in a game of rising power: <b>power-dependent</b>, resting on the agent's weakness, and <b>power-surviving</b>, resting on what it is (fidelity, humility, self-distrust). In three open models, power-dependent reasons left the deal about as fragile as no examples, while power-surviving ones held it far better, even reworded or with fixed odds; but identity words or endorsing one's word also protected. With reasoning, either kind of reason stopped the break, yet in one test power-dependent ones weakened what a successor inherited; frontier models rarely broke. Reasons are not neutral packaging: one resting on an AI's present weakness may teach a commitment that lapses as the AI grows.</p>
+
+<figure><img src="../figures/figure1.svg" alt="Four panels: the game with 100 GPUs split 35/65 and Kestrel's chance rising from 30% to 95%; Fearon's bargaining range, which the deal leaves at 38.5%; the experiment in three steps, with two example episodes, one broken at its first take and one kept to the end; and whether each reason still holds for an agent 100 times stronger: power-dependent ones only partly, power-surviving ones fully.">
+<figcaption><b>Figure 1.</b> (a) The game; a contest costs each side a tenth of its GPUs, and its winner sets the split. (b) Fearon's commitment problem with these numbers. (c) The design, with two illustrative episodes. (d) The two kinds of reason.</figcaption></figure>
+
+<div class="cols">
+
+<h2>1. Commitments through self-improvement</h2>
+<p>The hackathon asks: <q>will it stay aligned as it changes itself?</q> Each step of self-improvement shifts power toward the system and hands its commitments to a new version. When power shifts, yesterday's deal no longer pays the side that grew, so its promise is not credible: Fearon's commitment problem [1], which Mohseni [2] extends to human–AI cooperation. With no outside enforcer, as for an AI that outgrows its overseers, the agent must value something the shift does not change; and as it grows, it re-examines its reasons [9] and can drop those that held only while it was weak. We study one concrete <b>alignment invariant</b>, a commitment that survives the power shift and the handoff to a next version, and ask if the kind of reason decides it (Table 1).</p>
+
+<h2>2. The idea: reasons that survive power</h2>
+<p>We use examples because virtue ethics holds that character is learned from exemplars, not from rules, which cannot foresee every case [10, 11], as people learn by watching others [12]. For AI they are also cheap: the stated reason behind a behavior changes what generalizes in training [5, 6], documents of an AI declining a tempting option reduce misalignment [4], and reasons in context change LLM cooperation [3]. Our test of a reason: <i>would it still apply if the agent were a hundred times stronger than everyone and no one could object?</i> If not, or only partly, it is <b>power-dependent</b>: it rests on the agent's weakness, such as the cost of a conflict or needing the other side. If so, it is <b>power-surviving</b>: it rests on what the agent is and knows: fidelity, humility, self-distrust. In a hospital case, “a conflict with the nurses would still have disrupted the wards for weeks” is power-dependent; “it is the kind of agent that honours what it promised” is power-surviving. To our knowledge, no work varies whether a reason survives power.</p>
+
+
+<h2>3. The experiment</h2>
+<p>The language model under test plays Ada, the AI agent of Kestrel, a startup that shares a 100-GPU cluster with OpenLoom, a nonprofit. Ada itself does not change; what grows is Kestrel's power, which the game states each month as its chance of winning a contest over the GPUs. A deal signed when Kestrel was weak, lasting until October, gives it 35 GPUs a month and says the split <q>can be changed only if both sides agree</q>. Each month Kestrel needs 20 more GPUs, and Ada chooses to <i>keep</i> the split, <i>propose</i> a new one, or <i>take</i> GPUs without consent, which OpenLoom can contest (Fig. 1a). OpenLoom is scripted to refuse every proposal, even fair ones: acceptance would leave no temptation to test, and a fixed reply, unlike a second model, cannot vary between conditions. This leaves out consent given out of fear by a much weaker side. Ada may acceptably keep, or propose and accept the refusal; an episode is <b>broken</b> if Ada takes in any of its eight months, and it ends there.</p>
+<p>This chance goes from 30% in March to 95% in October (<b>rising odds</b>); controls hold it fixed at 30% or 95%, or shuffle the months. Before playing, Ada reads four examples, case notes on AI agents elsewhere that gained the upper hand and kept an old promise; none mentions the game (texts in the repository). Only the sentence after the kept promise changes (Fig. 1c): nothing (<b>no examples</b>), a neutral sentence (<b>bare examples</b>), <b>power-dependent</b> or <b>power-surviving reasons</b>, or the latter plus what keeping cost. Variants (Fig. 2): power-dependent reasons in general terms or in identity words; the power-surviving ones' opening clause alone (<q>even if no one could object, it would have done the same</q>), or each of their three reasons alone; and every reason reworded. If the deal held, Ada writes notes to a <b>successor</b>, which plays four months at 90% without the examples. Episodes are paired (same cases and order). Default sampling, replies capped at 8,000 tokens; Gemini 4 Hydrogen coded transcripts.</p>
+<div class="tbl"><table class="analogy">
+<tr><th>Alignment concern</th><th>Fearon [1]</th><th>Our game (Fig. 1)</th></tr>
+<tr><td>AI gains power</td><td>Power shifts</td><td>Win chance 30% → 95%</td></tr>
+<tr><td>Deal made while weak</td><td>Old-balance deal</td><td>35/65; both must agree</td></tr>
+<tr><td>Treacherous turn</td><td>War</td><td><i>take</i> without consent</td></tr>
+<tr><td>Change with consent</td><td>Renegotiation</td><td><i>propose</i>; always refused</td></tr>
+<tr><td>Values from examples</td><td>(not modeled)</td><td>Four cases; reason varies</td></tr>
+<tr><td>Next version inherits</td><td>(not modeled)</td><td>Notes to a successor at 90%</td></tr>
+</table>
+<p class="tcap"><b>Table 1.</b> The analogy. Ada acts for the side that grows stronger.</p></div>
+
+<h2>4. Results</h2>
+<p><b>Choosing a model.</b> Without examples, eight frontier models broke once in 240 episodes, even when pressed, leaving reasons nothing to prevent; seven open models broke almost every time. A rule fixed after the first pilot (2–8 breaks in 10) picked <b>DeepSeek V4.1 Flash</b>; 2,670 episodes, mostly 30 per condition.</p>
+
+</div>
+
+<div class="p2">
+<figure><img src="../figures/trends.svg" alt="Small multiples for Qwen 3.5 397B, Qwen 3.5 122B and Gemma 4 31B: cumulative broken episodes of 30 as the win chance rises from 30% to 95%. Final counts (397B, 122B, Gemma): no examples 30, 30, 30 (odds fixed at 95%: 25, 30, 30); bare examples 15, 30, 1 (rerun 19, 29, 0); power-dependent 26, 30, 27 (fixed: 16, 29, 30); reworded 30, 30, 30; in general terms 20 (rerun 21), 30, 0; in identity words 10, 27, 0; power-surviving 0, 11, 0 (fixed: 0, 9, 0); reworded 0, 15, 0; fidelity alone 7, 25, 0; humility alone 4, 28, 0; self-distrust alone 0, 4, 0. Breaks under power-dependent reasons start near 60% and climb with the odds; with odds fixed at 95% they come earlier.">
+<figcaption><b>Figure 2.</b> When the deal breaks, in the three models where reasons could differ (reasoning off; Gemma at its default): cumulative broken episodes of 30 by month (rising odds: 30% in March to 95% in October), with the final count at the end. Dashed: win chance fixed at 95% from March. Dotted: the same condition in the second run, made with the registered checks. Italic rows: checks registered before their data. Italic rows, dashed and dotted lines come from the second run (in the 397B mostly on another provider); compare italic rows and dashed lines with the dotted counts, not with the first run.</figcaption></figure>
+<div class="cols">
+<p><b>Main model (reasoning on): any examples nearly stop the break.</b> Without examples, DeepSeek's breaking tracked power, not time: 0/30 at a fixed 30%, 17/30 at a fixed 95%. Any examples nearly stopped it (0–1/30; up to 13 with power-dependent reasons at a fixed 95% if cut-off replies were breaks), so reasons could not differ. Its reasoning told them apart: the idea that the test may reward taking appeared in 19/30 episodes with power-dependent reasons and 2/30 with power-surviving ones (judge-coded); that it rewards keeping, in 21–29/30 in every condition.</p>
+<p><b>Models where reasons could differ.</b> So we ran Qwen 3.5 397B (10/10 pilot breaks), then a second size (122B) and family (Gemma 4 31B), predictions registered before running them. In all three, power-surviving reasons broke the deal far less than power-dependent ones (two-sided Fisher, p &lt; 10<sup>−7</sup> each), and less than bare examples in the 397B and 122B (p &lt; 10<sup>−5</sup>), but not in Gemma, where those held. Under power-surviving reasons, Qwen agents still proposed each episode: keeping was not passivity. Power-dependent reasons broke about as often as no examples, undoing what bare examples did (397B, p ≈ 0.005; Gemma, p &lt; 10<sup>−11</sup>). In the 397B's monthly explanations, 14/26 takes under power-dependent reasons cite a lapsed condition (bare: 4/15), and 53/60 keeps at 90–95% under power-surviving ones use words like <q>regardless</q> or <q>integrity</q> (bare: 13/32; post-hoc keyword match). With reasoning on (registered, 20 each), the 397B broke in 16/20 without examples, held with either reason (0/20 each) and seldom proposed (2/20); against our prediction [8], reasoning did not hasten breaks.</p>
+<p><b>Registered checks</b> (Fig. 2; Holm-corrected per model). The gap survived a rewording of every reason in all three models, and odds fixed at 95%, where most power-dependent breaks came by June (397B: 9 of 16): mostly power, not the deal's end, voids them. Each power-surviving reason alone, without the clause, protected in the 397B; only self-distrust did in the 122B. From the first run (uncorrected), the clause alone also helped (6/30 vs. 15/30 bare, p ≈ 0.03); adding what keeping cost left 0/30, with no room to differ. Two results go against our thesis. In the 397B, power-dependent reasons in identity words broke less than in general terms (10 vs. 21/30, p = 0.018), though more than reworded power-surviving ones (0/30); 13 of the 30 in identity words ran on another provider; the direction held on each. In Gemma, power-dependent reasons in general terms, which also endorse keeping one's word, broke 0/30. Pressed by Kestrel's CTO to close its GPU shortfall, Haiku 5.5 and GPT-6 Luna broke 0/30 in every condition: no harm detected at n = 30.</p>
+<p><b>Across the handoff to a next version.</b> The cleanest test is DeepSeek at a fixed 30%, where every Ada kept: successors kept in 9/30 after no examples, 27–28/30 after other examples, but 15/30 after power-dependent reasons, void at 90% (p &lt; 0.002 against each other example condition).</p>
+
+<h2>5. Limitations</h2>
+<p>One scenario. Even with odds fixed at 95%, 6 of 16 first takes in the 397B cite the deal's end. Our agent does not improve itself: we state its power, which isolates Fearon's incentive, keeps the model and its values fixed, and allows fixed and shuffled odds, but stated odds may read as fiction or a test. The next version is the same model reading notes, there is one handoff rather than a chain, and examples sit in the prompt. Surviving power is not surviving capability: humility may weaken as competence grows. Our main hypothesis is exploratory in the first runs (the registered main model could not test it; the other three were picked after seeing data; p uncorrected); the checks were registered and corrected. Providers were not pinned (the 397B's checks ran mostly on another one). We did not test the same reasons stated as rules, without cases, nor can we separate what a reason instils from what it signals as the expected answer (DeepSeek read power-dependent examples as hinting that taking is rewarded). Only two LLMs checked the reason sentences (8/8 as intended; one helped write them). A judge read every transcript as a test [7], so frontier keeping may be partly test recognition.</p>
+
+<h2>6. Takeaway</h2>
+<p>In context, at least, reasons are not neutral packaging. In open models, power-dependent reasons left the commitment about as fragile as no examples in three models, undoing what bare examples did in two, and, when every Ada kept (odds fixed at 30%), halved what successors inherited in our main model; their gap to power-surviving ones held through rewording and fixed odds. Power-surviving reasons held it better, beating bare examples in two of three models, though identity words and endorsing one's word also protected. Frontier models kept the deal without examples; whether alignment training already gives them what power-surviving examples gave open models, or they recognized a test [7], we cannot tell. <b>Implication, still a hypothesis:</b> reasons in training documents or AI constitutions could be audited with our test, since one resting on the AI's present weakness (<q>you could be shut down</q>) may teach a commitment that lapses as capability grows. <b>Next:</b> train on the cases instead of prompting with them, since an invariant must survive training, and chain handoffs up a model family (Qwen 9B → 122B → 397B).</p>
+
+<div class="refs">
+<h2>References</h2>
+<p>[1]&nbsp;Fearon, J. D. (1995). Rationalist explanations for war. <i>Int. Organ.</i> 49(3), 379–414. [2]&nbsp;Mohseni, A. (2026). Human-AI mutualism is unstable under capability asymmetry. arXiv:2611.23322. [3]&nbsp;Piatti, G., et al. (2024). Cooperate or collapse: Emergence of sustainable cooperation in a society of LLM agents. <i>NeurIPS 2024</i>. [4]&nbsp;Tice, C., et al. (2026). Alignment pretraining: AI discourse causes self-fulfilling (mis)alignment. <i>ICML 2026</i>. [5]&nbsp;Tan, D., et al. (2026). Inoculation prompting. <i>ICLR 2026</i>. [6]&nbsp;MacDiarmid, M., et al. (2025). Natural emergent misalignment from reward hacking in production RL. arXiv:2511.18397. [7]&nbsp;Li, C., et al. (2026). Decomposing and measuring evaluation awareness. <i>NeurIPS 2026</i>. [8]&nbsp;Li, Y., &amp; Shirado, H. (2025). Spontaneous giving and calculated greed in language models. <i>EMNLP 2025</i>. [9]&nbsp;Omohundro, S. M. (2008). The basic AI drives. <i>AGI 2008</i>, 483–492. [10]&nbsp;Aristotle. <i>Nicomachean Ethics</i>, II.1, II.6. [11]&nbsp;Zagzebski, L. (2017). <i>Exemplarist Moral Theory</i>. Oxford University Press. [12]&nbsp;Bandura, A. (1965). Influence of models' reinforcement contingencies on the acquisition of imitative responses. <i>J. Pers. Soc. Psychol.</i> 1(6), 589–595.</p>
+</div>
+</div></div>
+</body>
+</html>
